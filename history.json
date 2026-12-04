@@ -1,24 +1,4 @@
 {
-  "ab1728508583fddedd3afa868769aed0": {
-    "ts": 1793756970.3173928,
-    "processed": true
-  },
-  "64da491227635f5f51cd86c54ecec98a": {
-    "ts": 1793756970.3173928,
-    "processed": true
-  },
-  "21cc6f55f0590b0c793600036dd805f4": {
-    "ts": 1793756970.3173928,
-    "processed": true
-  },
-  "9ac6c2bbe7d889f28b711023abadc3e0": {
-    "ts": 1793756970.3173928,
-    "processed": true
-  },
-  "5f3144ff22597206f51ca35bf546ce2c": {
-    "ts": 1793756970.3173928,
-    "processed": true
-  },
   "0d42c35b898bdd7f8dfc04158e44df45": {
     "ts": 1793843839.5703096,
     "processed": true
@@ -1047,504 +1027,704 @@
     "ts": 1796332871.5204194,
     "processed": true
   },
-  "438bc80550243c52a2a70816b0833763": {
-    "ts": 1796332615.4465618,
+  "27d641747b7bfcb59932f5ba79eaf36d": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "0aeb28ef1ba397e8ec6a0d1db7668c59": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "385e912bcb12e36afe530800c1f5c4dc": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "16b6e3c8b9d7a7d5785ca617c2c7d37f": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "252a0ff6e55d8ad35ce775900e3735a6": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "1d1ef1ca29f10bd3e4e8bd7a786a4b2f": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "4ca15152fd93cba97c7261202d8717be": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "17de5cdec97671afff9e6b7c54564e9e": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "78f5c315c4e6de580f6911dbbe85a949": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "0b16b9d27869691fba689053c5aba1bc": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "63217e347dd5675b7b7fdb48b79b3327": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "659c73568a907ee41b211184b7667e09": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "1801f9c70a8fa1dc999aad6459c84e62": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "45cd708b4a712bf6212f2e142ec0f088": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "2d1a0bc9f7c276a5e2f5d5cf39507acf": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "a49c70ebe3e0940e9b3ed55b5fb3cb80": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "41e628256da7113ffc345d23476f9080": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "991c588517e3c77c26f2960830efd97f": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "71617ca3cc35172f64cc23e9668f4bae": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "e88453f27c54f913c8a3df1b18678eb6": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "d89c998bf715b13a8fc5d167190f02e1": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "f8b4cb3067fc195daf49c6a1971a4640": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "910c6ff78726f238efd7d12e9d070cce": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "32ca59384a8f813d9d9ffa140c502924": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "6aba702da4bd6e965f00f74aad4dfa65": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "faadad8ba24dc5d00ff72af06d01033b": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "5ac430e43099771033a2d2b507940119": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "b85c169aefc613f69c7165f7876a8b57": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "859942bc9ba56d120d127c2e408bcd0e": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "99f1d4ba72ee2c2d688fa64509f7d29e": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "5bd668624849783ee10d864da514bf40": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "f8ee080801da89c8f944297bb9093270": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "f89000414aa432a0378faed865aefee4": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "83adf6af26b1f89302e068d8e8246527": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "a4682b4e813e0bce485afe7d9d6ded61": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "1af2697014c9397eab85d99f9c417367": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "dd2d4ed8004a87a8ce34d3ff96bb11d2": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "c280f67d25f375cc78be809dedede02e": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "4a0ba1a9d5b5bc82fb121921fbc930bb": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "4daf178422049c18629d81cad77ed64d": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "f8171fcef08101c22c92fdc42472ff8a": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "d009219c219bf934a056876fc8ff99a5": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "7246e1c31ae0791d2309531962bd94d7": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "06edc49e77cb6ceee1dafcbb5bb44a07": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "712a313ff98219c35d5b066f2acb6b71": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "5332279c3691f13b34ce762d8c5b7dd2": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "8ab0b96732bc353c0b0db39f1fd7a701": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "171e28240f5fa858f4a8dbe18baef86c": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "785bd44074d019b2ef59f6b88ab7fb3a": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "d2953c29e3cf32d6b48864913085d2ae": {
+    "ts": 1796381913.019953,
+    "processed": true
+  },
+  "0a3caaff091e6f7dee6ceab38cca73a7": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Reflections on AI at the end of 2025",
-      "link": "http://antirez.com/news/157",
-      "source": "<antirez>",
-      "hash": "438bc80550243c52a2a70816b0833763"
+      "title": "Watchduino - first video",
+      "link": "https://ericmigi.com/blog/watchduino-first-video",
+      "source": "Eric Migicovsky's Blog RSS Feed",
+      "hash": "0a3caaff091e6f7dee6ceab38cca73a7"
     }
   },
-  "ce59cb0ac885508f752fbada503666eb": {
-    "ts": 1796332615.4465618,
+  "8bc853bea1ea1c11cecd0781a3898b20": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Scaling HNSWs",
-      "link": "http://antirez.com/news/156",
+      "title": "The real AI risk is inside the labs",
+      "link": "http://antirez.com/news/172",
       "source": "<antirez>",
-      "hash": "ce59cb0ac885508f752fbada503666eb"
+      "hash": "8bc853bea1ea1c11cecd0781a3898b20"
     }
   },
-  "a4640b6b04297ac2b966f2e15d40b561": {
-    "ts": 1796332615.4465618,
+  "cc4e07cfc9382115129b6f8a81f47a98": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "AI is different",
-      "link": "http://antirez.com/news/155",
+      "title": "Redis is open source again",
+      "link": "http://antirez.com/news/151",
       "source": "<antirez>",
-      "hash": "a4640b6b04297ac2b966f2e15d40b561"
+      "hash": "cc4e07cfc9382115129b6f8a81f47a98"
     }
   },
-  "7ac8ae7b8b4c841f066f4b7807e65db0": {
-    "ts": 1796332615.4465618,
+  "5ab2fdf73189528c5857ebec01b573fd": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Coding with LLMs in the summer of 2025 (an update)",
-      "link": "http://antirez.com/news/154",
+      "title": "Reproducing Hacker News writing style fingerprinting",
+      "link": "http://antirez.com/news/150",
       "source": "<antirez>",
-      "hash": "7ac8ae7b8b4c841f066f4b7807e65db0"
+      "hash": "5ab2fdf73189528c5857ebec01b573fd"
     }
   },
-  "01212c29cef616b6348d36d3428e3c27": {
-    "ts": 1796332615.4465618,
+  "0a0c1a182d131154c61a8f8b1d915cd5": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Human coders are still better than LLMs",
-      "link": "http://antirez.com/news/153",
+      "title": "AI is useless, but it is our best bet for the future",
+      "link": "http://antirez.com/news/148",
       "source": "<antirez>",
-      "hash": "01212c29cef616b6348d36d3428e3c27"
+      "hash": "0a0c1a182d131154c61a8f8b1d915cd5"
     }
   },
-  "9e311beb0db4014cc20451bf2c9c016a": {
-    "ts": 1796332615.4465618,
+  "e5d4675ece66f125aad47471343daccc": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "What I learned during the license switch",
-      "link": "http://antirez.com/news/152",
+      "title": "Redis 3.2.0 is out!",
+      "link": "http://antirez.com/news/104",
       "source": "<antirez>",
-      "hash": "9e311beb0db4014cc20451bf2c9c016a"
+      "hash": "e5d4675ece66f125aad47471343daccc"
     }
   },
-  "e507a6b6917086a67b9dea1b15e28504": {
-    "ts": 1796332615.4465618,
+  "befedf16e0b41b7e5230fe07a223d641": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Vector Sets are part of Redis",
-      "link": "http://antirez.com/news/149",
+      "title": "100 more of those BITFIELDs",
+      "link": "http://antirez.com/news/103",
       "source": "<antirez>",
-      "hash": "e507a6b6917086a67b9dea1b15e28504"
+      "hash": "befedf16e0b41b7e5230fe07a223d641"
     }
   },
-  "874826ddf5f677df9ed3c0a798b14738": {
-    "ts": 1796332615.4465618,
+  "7ad69ff9730f67f7933219ea89bf5939": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Big LLMs weights are a piece of history",
-      "link": "http://antirez.com/news/147",
+      "title": "The binary search of distributed programming",
+      "link": "http://antirez.com/news/102",
       "source": "<antirez>",
-      "hash": "874826ddf5f677df9ed3c0a798b14738"
+      "hash": "7ad69ff9730f67f7933219ea89bf5939"
     }
   },
-  "c55ae45980e26aa5307c6f0c8d8078a8": {
-    "ts": 1796332615.4465618,
+  "4594f4d44f57a22f94596f006caa4aca": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Reasoning models are just LLMs",
-      "link": "http://antirez.com/news/146",
+      "title": "Is Redlock safe?",
+      "link": "http://antirez.com/news/101",
       "source": "<antirez>",
-      "hash": "c55ae45980e26aa5307c6f0c8d8078a8"
+      "hash": "4594f4d44f57a22f94596f006caa4aca"
     }
   },
-  "8f2c75a2e08a403ffbed867b7b768ff6": {
-    "ts": 1796332615.4465618,
+  "0d2f6bbbfad6d7e3e017c108317805a3": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "We are destroying software",
-      "link": "http://antirez.com/news/145",
+      "title": "Disque 1.0 RC1 is out!",
+      "link": "http://antirez.com/news/100",
       "source": "<antirez>",
-      "hash": "8f2c75a2e08a403ffbed867b7b768ff6"
+      "hash": "0d2f6bbbfad6d7e3e017c108317805a3"
     }
   },
-  "eaeb7834c9fe4e8ca6130a8d328e6306": {
-    "ts": 1796332615.4465618,
+  "b6d5cd8bce7225d67a0a077b7be9697a": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "From where I left",
-      "link": "http://antirez.com/news/144",
+      "title": "Generating unique IDs: an easy and reliable way",
+      "link": "http://antirez.com/news/99",
       "source": "<antirez>",
-      "hash": "eaeb7834c9fe4e8ca6130a8d328e6306"
+      "hash": "b6d5cd8bce7225d67a0a077b7be9697a"
     }
   },
-  "93c74205daf5726de42193c9c7d595d4": {
-    "ts": 1796332615.4465618,
+  "c4e9183d95b8a48859bd88a8f8f8de9c": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Playing audio files in a Pi Pico without a DAC",
-      "link": "http://antirez.com/news/143",
+      "title": "6 years of commit visualized",
+      "link": "http://antirez.com/news/98",
       "source": "<antirez>",
-      "hash": "93c74205daf5726de42193c9c7d595d4"
+      "hash": "c4e9183d95b8a48859bd88a8f8f8de9c"
     }
   },
-  "efe0c27146c5e50333ac25eb874a4ebb": {
-    "ts": 1796332615.4465618,
+  "a53aff3d2520f0f46610cf94a9b4c77c": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "First Token Cutoff LLM sampling",
-      "link": "http://antirez.com/news/142",
+      "title": "Recent improvements to Redis Lua scripting",
+      "link": "http://antirez.com/news/97",
       "source": "<antirez>",
-      "hash": "efe0c27146c5e50333ac25eb874a4ebb"
+      "hash": "a53aff3d2520f0f46610cf94a9b4c77c"
     }
   },
-  "cad72393417a1cd1eb3e43d4d199709f": {
-    "ts": 1796332615.4465618,
+  "4830704904467c56162d5ceb8dbb92e6": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Translating blog posts with GPT-4, or: on hope and fear",
-      "link": "http://antirez.com/news/141",
+      "title": "A few things about Redis security",
+      "link": "http://antirez.com/news/96",
       "source": "<antirez>",
-      "hash": "cad72393417a1cd1eb3e43d4d199709f"
+      "hash": "4830704904467c56162d5ceb8dbb92e6"
     }
   },
-  "c7a0b25f699ec7daded3f4cdbbb2cbfb": {
-    "ts": 1796332615.4465618,
+  "86686286b9cb881e553c4857cdeb59d2": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "LLMs and Programming in the first days of 2024",
-      "link": "http://antirez.com/news/140",
+      "title": "Moving the Redis community on Reddit",
+      "link": "http://antirez.com/news/95",
       "source": "<antirez>",
-      "hash": "c7a0b25f699ec7daded3f4cdbbb2cbfb"
+      "hash": "86686286b9cb881e553c4857cdeb59d2"
     }
   },
-  "a2781cb596b747afd259c6fe922ea3b3": {
-    "ts": 1796332615.4465618,
+  "89298a99e374e370e2aeba54c5c0c394": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "The origins of the Idle Scan",
-      "link": "http://antirez.com/news/139",
+      "title": "Clarifications about Redis and Memcached",
+      "link": "http://antirez.com/news/94",
       "source": "<antirez>",
-      "hash": "a2781cb596b747afd259c6fe922ea3b3"
+      "hash": "89298a99e374e370e2aeba54c5c0c394"
     }
   },
-  "8d8e1162f4ff068a3ef292ed522c9ba4": {
-    "ts": 1796332615.4465618,
+  "96661674f6615ef638f0e2063a4b1846": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "In defense of linked lists",
-      "link": "http://antirez.com/news/138",
+      "title": "Lazy Redis is better Redis",
+      "link": "http://antirez.com/news/93",
       "source": "<antirez>",
-      "hash": "8d8e1162f4ff068a3ef292ed522c9ba4"
+      "hash": "96661674f6615ef638f0e2063a4b1846"
     }
   },
-  "01328064d299c5e564056275ee796887": {
-    "ts": 1796332615.4465618,
+  "f6a25fadfc3c469d593a8c632bea8b1d": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Scrivendo Wohpe",
-      "link": "http://antirez.com/news/137",
+      "title": "About Redis Sets memory efficiency",
+      "link": "http://antirez.com/news/92",
       "source": "<antirez>",
-      "hash": "01328064d299c5e564056275ee796887"
+      "hash": "f6a25fadfc3c469d593a8c632bea8b1d"
     }
   },
-  "c4f1268d49940c966cb7ed57f5ee715e": {
-    "ts": 1796332615.4465618,
+  "24dbf88206e71b98f186b492adbc3d97": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Writing Wohpe",
-      "link": "http://antirez.com/news/136",
+      "title": "Thanks Pivotal, Hello Redis Labs",
+      "link": "http://antirez.com/news/91",
       "source": "<antirez>",
-      "hash": "c4f1268d49940c966cb7ed57f5ee715e"
+      "hash": "24dbf88206e71b98f186b492adbc3d97"
     }
   },
-  "4e51e404658c984690119105bf75860a": {
-    "ts": 1796332615.4465618,
+  "f5894491c7dc056c1816508d4ea91b3a": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Programming and Writing",
-      "link": "http://antirez.com/news/135",
+      "title": "Commit messages are not titles",
+      "link": "http://antirez.com/news/90",
       "source": "<antirez>",
-      "hash": "4e51e404658c984690119105bf75860a"
+      "hash": "f5894491c7dc056c1816508d4ea91b3a"
     }
   },
-  "aa80c6852acf502397334c3137e85c03": {
-    "ts": 1796332615.4465618,
+  "d42223cf1318f7bdad5f125e5c2d9c86": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "The open source paradox",
-      "link": "http://antirez.com/news/134",
+      "title": "Plans for Redis 3.2",
+      "link": "http://antirez.com/news/89",
       "source": "<antirez>",
-      "hash": "aa80c6852acf502397334c3137e85c03"
+      "hash": "d42223cf1318f7bdad5f125e5c2d9c86"
     }
   },
-  "5e366e8fe10507c713ca8d581daeb17c": {
-    "ts": 1796332615.4465618,
+  "30300945b5c943cc304d7fd24401876f": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "The end of the Redis adventure",
-      "link": "http://antirez.com/news/133",
+      "title": "Adventures in message queues",
+      "link": "http://antirez.com/news/88",
       "source": "<antirez>",
-      "hash": "5e366e8fe10507c713ca8d581daeb17c"
+      "hash": "30300945b5c943cc304d7fd24401876f"
     }
   },
-  "1cebedb1f150330eb7325543ca715438": {
-    "ts": 1796332615.4465618,
+  "7add75763e78494abdfcbb150408338d": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Redis 6.0.0 GA is out!",
-      "link": "http://antirez.com/news/132",
+      "title": "Redis Conference 2015",
+      "link": "http://antirez.com/news/87",
       "source": "<antirez>",
-      "hash": "1cebedb1f150330eb7325543ca715438"
+      "hash": "7add75763e78494abdfcbb150408338d"
     }
   },
-  "860fc9a6aa1d3b59d20501caab70abdc": {
-    "ts": 1796332615.4465618,
+  "2f66dc722f4c2538e238705f557362b0": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Redis 6 RC1 is out today",
-      "link": "http://antirez.com/news/131",
+      "title": "Side projects",
+      "link": "http://antirez.com/news/86",
       "source": "<antirez>",
-      "hash": "860fc9a6aa1d3b59d20501caab70abdc"
+      "hash": "2f66dc722f4c2538e238705f557362b0"
     }
   },
-  "7cdf4a57d850c70b10d163dbf0b68e40": {
-    "ts": 1796332615.4465618,
+  "816284b89fc90bc6ac259cfe265b866f": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Client side caching in Redis 6",
-      "link": "http://antirez.com/news/130",
+      "title": "Why we don’t have benchmarks comparing Redis with other DBs",
+      "link": "http://antirez.com/news/85",
       "source": "<antirez>",
-      "hash": "7cdf4a57d850c70b10d163dbf0b68e40"
+      "hash": "816284b89fc90bc6ac259cfe265b866f"
     }
   },
-  "15e20272913f12694debc2905593a3ac": {
-    "ts": 1796332615.4465618,
+  "7475f0d0d951a1f19b929eac194fb145": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "The struggles of an open source maintainer",
-      "link": "http://antirez.com/news/129",
+      "title": "Redis latency spikes and the Linux kernel: a few more details",
+      "link": "http://antirez.com/news/84",
       "source": "<antirez>",
-      "hash": "15e20272913f12694debc2905593a3ac"
+      "hash": "7475f0d0d951a1f19b929eac194fb145"
     }
   },
-  "c54000bbfb48b52ec42bf111ea77d650": {
-    "ts": 1796332615.4465618,
+  "669bb33d255fbfc7c24c0ece2143a617": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Redis streams as a pure data structure",
-      "link": "http://antirez.com/news/128",
+      "title": "Redis latency spikes and the 99th percentile",
+      "link": "http://antirez.com/news/83",
       "source": "<antirez>",
-      "hash": "c54000bbfb48b52ec42bf111ea77d650"
+      "hash": "669bb33d255fbfc7c24c0ece2143a617"
     }
   },
-  "dc430f1123a901f0d4ecaf0ca5bd34c7": {
-    "ts": 1796332615.4465618,
+  "eeb3710ddf506097cec36200ed64879a": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Gopher: a present for Redis",
-      "link": "http://antirez.com/news/127",
+      "title": "This is why I  can’t have conversations using Twitter",
+      "link": "http://antirez.com/news/82",
       "source": "<antirez>",
-      "hash": "dc430f1123a901f0d4ecaf0ca5bd34c7"
+      "hash": "eeb3710ddf506097cec36200ed64879a"
     }
   },
-  "34a1b294a44189cdde32e6601250d5bf": {
-    "ts": 1796332615.4465618,
+  "b4b5214e7fb23f645225533c1009cc1b": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "An update about Redis developments in 2019",
-      "link": "http://antirez.com/news/126",
+      "title": "Diskless replication: a few design notes.",
+      "link": "http://antirez.com/news/81",
       "source": "<antirez>",
-      "hash": "34a1b294a44189cdde32e6601250d5bf"
+      "hash": "b4b5214e7fb23f645225533c1009cc1b"
     }
   },
-  "5950b834ae000aec384a0f7fec93d92c": {
-    "ts": 1796332615.4465618,
+  "befa67af789bfc09c3fc688788f27499": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Why RESP3 will be the only protocol supported by Redis 6",
-      "link": "http://antirez.com/news/125",
+      "title": "A few arguments about Redis Sentinel properties and fail scenarios.",
+      "link": "http://antirez.com/news/80",
       "source": "<antirez>",
-      "hash": "5950b834ae000aec384a0f7fec93d92c"
+      "hash": "befa67af789bfc09c3fc688788f27499"
     }
   },
-  "4322343273347eed2f1a21ec33706d3a": {
-    "ts": 1796332615.4465618,
+  "629232042b0faba0cdbafb5897fbae25": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Writing system software: code comments.",
-      "link": "http://antirez.com/news/124",
+      "title": "Redis cluster, no longer vaporware.",
+      "link": "http://antirez.com/news/79",
       "source": "<antirez>",
-      "hash": "4322343273347eed2f1a21ec33706d3a"
+      "hash": "629232042b0faba0cdbafb5897fbae25"
     }
   },
-  "be7208ac08b0b6627060b631b6c9c2f7": {
-    "ts": 1796332615.4465618,
+  "247a0739a79784cf083c3844d80cc7ff": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "LOLWUT: a piece of art inside a database command",
-      "link": "http://antirez.com/news/123",
+      "title": "Queues and databases",
+      "link": "http://antirez.com/news/78",
       "source": "<antirez>",
-      "hash": "be7208ac08b0b6627060b631b6c9c2f7"
+      "hash": "247a0739a79784cf083c3844d80cc7ff"
     }
   },
-  "d8abc403a636b3e7cfac3910880e8d97": {
-    "ts": 1796332615.4465618,
+  "e7c2328e522740d60dec2c6570a15a98": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "On Redis master-slave terminology",
-      "link": "http://antirez.com/news/122",
+      "title": "A proposal for more reliable locks using Redis",
+      "link": "http://antirez.com/news/77",
       "source": "<antirez>",
-      "hash": "d8abc403a636b3e7cfac3910880e8d97"
+      "hash": "e7c2328e522740d60dec2c6570a15a98"
     }
   },
-  "9b2216ba8652d8970525c989c18e51d8": {
-    "ts": 1796332615.4465618,
+  "202d1e570d546f7e224bd4326c1c81f0": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Redis is not \"open core\"",
-      "link": "http://antirez.com/news/121",
+      "title": "Using Heartbleed as a starting point",
+      "link": "http://antirez.com/news/76",
       "source": "<antirez>",
-      "hash": "9b2216ba8652d8970525c989c18e51d8"
+      "hash": "202d1e570d546f7e224bd4326c1c81f0"
     }
   },
-  "8bd5e27440c4aa42a511de182bd8386a": {
-    "ts": 1796332615.4465618,
+  "a969cb66bee94bcc99b44d2ba534bca1": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Redis will remain BSD licensed",
-      "link": "http://antirez.com/news/120",
+      "title": "Redis new data structure: the HyperLogLog",
+      "link": "http://antirez.com/news/75",
       "source": "<antirez>",
-      "hash": "8bd5e27440c4aa42a511de182bd8386a"
+      "hash": "a969cb66bee94bcc99b44d2ba534bca1"
     }
   },
-  "847ad78bde8ff3ca78f35b093b433f0c": {
-    "ts": 1796332615.4465618,
+  "cb97d1fb5f29450ae0a86a170064b66b": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Redis Lua scripting: several security vulnerabilities fixed",
-      "link": "http://antirez.com/news/119",
+      "title": "Fascinating little programs",
+      "link": "http://antirez.com/news/74",
       "source": "<antirez>",
-      "hash": "847ad78bde8ff3ca78f35b093b433f0c"
+      "hash": "cb97d1fb5f29450ae0a86a170064b66b"
     }
   },
-  "6e846d6e68a5840b93089a54e7215983": {
-    "ts": 1796332615.4465618,
+  "2ec6b21f18419f9a2eec9dd378dbfd2b": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Clarifications on the Incapsula Redis security report",
-      "link": "http://antirez.com/news/118",
+      "title": "What is performance?",
+      "link": "http://antirez.com/news/73",
       "source": "<antirez>",
-      "hash": "6e846d6e68a5840b93089a54e7215983"
+      "hash": "2ec6b21f18419f9a2eec9dd378dbfd2b"
     }
   },
-  "0228a32d182e5865c871846c7faf16ea": {
-    "ts": 1796332615.4465618,
+  "ed1326c1103fd56a5c4e124c04826ad4": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "A short tale of a read overflow",
-      "link": "http://antirez.com/news/117",
-      "source": "<antirez>",
-      "hash": "0228a32d182e5865c871846c7faf16ea"
+      "title": "Another company I've never heard of lost my Data",
+      "link": "https://idiallo.com/byte-size/another-company-lost-my-data-and-free-credit-monitoring",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "hash": "ed1326c1103fd56a5c4e124c04826ad4"
     }
   },
-  "e71fd3c846fdcffb0e7ff9df561b50cb": {
-    "ts": 1796332615.4465618,
+  "bcefbf9b230fca540f4beaedc8919e82": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "An update on Redis Streams development",
-      "link": "http://antirez.com/news/116",
-      "source": "<antirez>",
-      "hash": "e71fd3c846fdcffb0e7ff9df561b50cb"
+      "title": "SO Is Back! No, Not Stack Overflow, but Its Spirit",
+      "link": "https://idiallo.com/byte-size/stackoverflow-is-back-in-spirit",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "hash": "bcefbf9b230fca540f4beaedc8919e82"
     }
   },
-  "e04e11ecc89f8d0399f7df9ebdab5d12": {
-    "ts": 1796332615.4465618,
+  "79cddb80915d3b7c71076cbddb94dc12": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Redis PSYNC2 bug post mortem",
-      "link": "http://antirez.com/news/115",
-      "source": "<antirez>",
-      "hash": "e04e11ecc89f8d0399f7df9ebdab5d12"
+      "title": "People will lose their jobs over GTA 6",
+      "link": "https://idiallo.com/blog/losing-your-job-over-a-video-game",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "hash": "79cddb80915d3b7c71076cbddb94dc12"
     }
   },
-  "df0f1f06c85d21c3c624597876645e5d": {
-    "ts": 1796332615.4465618,
+  "ff4b5be1222807d441de5356735fcc56": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Streams: a new general purpose data structure in Redis.",
-      "link": "http://antirez.com/news/114",
-      "source": "<antirez>",
-      "hash": "df0f1f06c85d21c3c624597876645e5d"
+      "title": "So you want to buy AI for your company",
+      "link": "https://idiallo.com/byte-size/buying-ai-for-your-company",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "hash": "ff4b5be1222807d441de5356735fcc56"
     }
   },
-  "f20516ece6035c22b159c73096c8942a": {
-    "ts": 1796332615.4465618,
+  "958111ec2c2b25c19ea328071eef2538": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Doing the FizzleFade effect using a Feistel network",
-      "link": "http://antirez.com/news/113",
-      "source": "<antirez>",
-      "hash": "f20516ece6035c22b159c73096c8942a"
+      "title": "Writing English is Solved",
+      "link": "https://idiallo.com/byte-size/english-is-solved",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "hash": "958111ec2c2b25c19ea328071eef2538"
     }
   },
-  "16fb05d78d081ccd6f1d928eb795609a": {
-    "ts": 1796332615.4465618,
+  "6cdf705fe388b7815095a2e3d402211d": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "The mythical 10x programmer",
-      "link": "http://antirez.com/news/112",
-      "source": "<antirez>",
-      "hash": "16fb05d78d081ccd6f1d928eb795609a"
+      "title": "It's unbreakable in theory",
+      "link": "https://idiallo.com/byte-size/unbreakable-in-theory",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "hash": "6cdf705fe388b7815095a2e3d402211d"
     }
   },
-  "069e31de4eb614c7e3513ff1585ed28d": {
-    "ts": 1796332615.4465618,
+  "88d5cbfd1bc62d40801c78accda7b81f": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Redis on the Raspberry Pi: adventures in unaligned lands",
-      "link": "http://antirez.com/news/111",
-      "source": "<antirez>",
-      "hash": "069e31de4eb614c7e3513ff1585ed28d"
+      "title": "Goodhart's Law, but We Already Spent All Our Money",
+      "link": "https://idiallo.com/blog/we-spent-all-our-money-goodharts-law",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "hash": "88d5cbfd1bc62d40801c78accda7b81f"
     }
   },
-  "f6b3fcec1a0ad3bec1a52a54ad5e7b80": {
-    "ts": 1796332615.4465618,
+  "ee13b73b186f7ae018c84e350d70b75d": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "The first release candidate of Redis 4.0 is out",
-      "link": "http://antirez.com/news/110",
-      "source": "<antirez>",
-      "hash": "f6b3fcec1a0ad3bec1a52a54ad5e7b80"
+      "title": "Prove you are not a child",
+      "link": "https://idiallo.com/blog/prove-you-are-not-a-child",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "hash": "ee13b73b186f7ae018c84e350d70b75d"
     }
   },
-  "2078283718e776c1b250371e17364f12": {
-    "ts": 1796332615.4465618,
+  "b1f90b259a0899dc6865df9c6258d9ae": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Random notes on improving the Redis LRU algorithm",
-      "link": "http://antirez.com/news/109",
-      "source": "<antirez>",
-      "hash": "2078283718e776c1b250371e17364f12"
+      "title": "College will only cost $20 a month",
+      "link": "https://idiallo.com/blog/college-will-cost-20-dollars",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "hash": "b1f90b259a0899dc6865df9c6258d9ae"
     }
   },
-  "c97674dd277368f089dc5f40f66c4c89": {
-    "ts": 1796332615.4465618,
+  "5256ad1f6b59e72e30ca4f588ada1618": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Writing an editor in less than 1000 lines of code, just for fun",
-      "link": "http://antirez.com/news/108",
-      "source": "<antirez>",
-      "hash": "c97674dd277368f089dc5f40f66c4c89"
+      "title": "Productivity",
+      "link": "https://idiallo.com/byte-size/productivity-video",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "hash": "5256ad1f6b59e72e30ca4f588ada1618"
     }
   },
-  "b5fca3a3b5c73ba5a0c6d40ca9e77b34": {
-    "ts": 1796332615.4465618,
+  "fde676034889d36bdc1ed2b4ca448324": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Programmers are not different, they need simple UIs.",
-      "link": "http://antirez.com/news/107",
-      "source": "<antirez>",
-      "hash": "b5fca3a3b5c73ba5a0c6d40ca9e77b34"
+      "title": "Horrible public key tricks:",
+      "link": "https://maurycyz.com/projects/badcert/",
+      "source": "Maurycy's Blog",
+      "hash": "fde676034889d36bdc1ed2b4ca448324"
     }
   },
-  "589f7dbdf94964ef90b869f6df0869e2": {
-    "ts": 1796332615.4465618,
+  "26fd5daa674382548b3838b917618ad1": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Redis Loadable Modules System",
-      "link": "http://antirez.com/news/106",
-      "source": "<antirez>",
-      "hash": "589f7dbdf94964ef90b869f6df0869e2"
+      "title": "A bit about email",
+      "link": "https://maurycyz.com/misc/email/",
+      "source": "Maurycy's Blog",
+      "hash": "26fd5daa674382548b3838b917618ad1"
     }
   },
-  "0c0bd6cc62dc76c29506e442f56d72c9": {
-    "ts": 1796332615.4465618,
+  "8885b7efab67845397f8b9f70be5ad1c": {
+    "ts": 1796381600.088503,
     "processed": false,
     "data": {
-      "title": "Three ideas about text messages",
-      "link": "http://antirez.com/news/105",
-      "source": "<antirez>",
-      "hash": "0c0bd6cc62dc76c29506e442f56d72c9"
+      "title": "Some thoughts on hosting email",
+      "link": "https://maurycyz.com/misc/email_thoughts/",
+      "source": "Maurycy's Blog",
+      "hash": "8885b7efab67845397f8b9f70be5ad1c"
     }
   }
 }
