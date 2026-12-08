@@ -1,16 +1,4 @@
 {
-  "0a2489bb33f85f22a12d4adaf9c64e25": {
-    "ts": 1794099635.497371,
-    "processed": true
-  },
-  "9a3c108ea3f4944a73deb26602553675": {
-    "ts": 1794099635.497371,
-    "processed": true
-  },
-  "46ad297842a9bf13f1df0d14c6414999": {
-    "ts": 1794099635.497371,
-    "processed": true
-  },
   "948b01932ddb1d2351213554af1d3b50": {
     "ts": 1794187306.0411134,
     "processed": true
@@ -1483,504 +1471,552 @@
     "ts": 1796612320.877247,
     "processed": true
   },
-  "a5e282a9bc79d93c9d8d93838821fb76": {
-    "ts": 1796612276.0789428,
+  "a698975d0f66419f9ffa02788505bee2": {
+    "ts": 1796714587.1315513,
+    "processed": true
+  },
+  "c7acab19b31ec51ca6eb078ab90d19c2": {
+    "ts": 1796714587.1315513,
+    "processed": true
+  },
+  "b7c75c3f1f17aa6c5ef2574c70590b1a": {
+    "ts": 1796714587.1315513,
+    "processed": true
+  },
+  "3f81e16f7b3d7f7809d874238cd3eae6": {
+    "ts": 1796714587.1315513,
+    "processed": true
+  },
+  "1810e24ad0d9f1634616af69888c4740": {
+    "ts": 1796714587.1315513,
+    "processed": true
+  },
+  "39ca0dddd116d9ce4917a2ecd86ca195": {
+    "ts": 1796714587.1315513,
+    "processed": true
+  },
+  "31b9079384e6617014e14b471f2ca423": {
+    "ts": 1796714587.1315513,
+    "processed": true
+  },
+  "369452d22709628cf508705864abec7c": {
+    "ts": 1796714587.1315513,
+    "processed": true
+  },
+  "6c4cd744eafd30449a49abf9e63fd240": {
+    "ts": 1796714587.1315513,
+    "processed": true
+  },
+  "8651e625050eb8ab8cf2c80e14339557": {
+    "ts": 1796714587.1315513,
+    "processed": true
+  },
+  "233f7364b0695fbe8e248498a4d37386": {
+    "ts": 1796714587.1315513,
+    "processed": true
+  },
+  "563bcbcac582ec3ae8492431fdcb7129": {
+    "ts": 1796714587.1315513,
+    "processed": true
+  },
+  "d382403b3f3fb2bc65b24cea0da209e0": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Pluralistic: Taylorism and AI's shared sales-pitch (27 Nov 2026)",
-      "link": "https://pluralistic.net/2026/11/27/taylor-made/",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "hash": "a5e282a9bc79d93c9d8d93838821fb76"
+      "title": "‘Down the Drain’",
+      "link": "https://leancrew.com/all-this/2026/12/down-the-drain/",
+      "source": "Daring Fireball",
+      "hash": "d382403b3f3fb2bc65b24cea0da209e0"
     }
   },
-  "5ccc45d90202a6a828414411e792fbb8": {
-    "ts": 1796612276.0789428,
+  "3b752350ac6f8fb6e1d77ba21dd7d696": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Pluralistic: Charles Koch is a cult leader (26 Nov 2026)",
-      "link": "https://pluralistic.net/2026/11/26/science-of-liberty/",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "hash": "5ccc45d90202a6a828414411e792fbb8"
+      "title": "The New York Times Acquires Letterboxd for $330 Million",
+      "link": "https://www.nytco.com/press/letterboxd/",
+      "source": "Daring Fireball",
+      "hash": "3b752350ac6f8fb6e1d77ba21dd7d696"
     }
   },
-  "2c79f085a7ae9fc562af832e7795d966": {
-    "ts": 1796612276.0789428,
+  "311d360718dd66c209c57e02d81f08b3": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Pluralistic: New York vs auto-enshittification (25 Nov 2026)",
-      "link": "https://pluralistic.net/2026/11/25/empire-state-strikes-back/",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "hash": "2c79f085a7ae9fc562af832e7795d966"
+      "title": "Tesla and SpaceX End Merger Talks, for Now",
+      "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html?unlocked_article_code=1.WFE.xZ8W.z58h1e38kT60",
+      "source": "Daring Fireball",
+      "hash": "311d360718dd66c209c57e02d81f08b3"
     }
   },
-  "b7e9b3cd6ae8809f5014f7697b0a53b7": {
-    "ts": 1796612276.0789428,
+  "c4e9183d95b8a48859bd88a8f8f8de9c": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Pluralistic: Free lunches (24 Nov 2026)",
-      "link": "https://pluralistic.net/2026/11/24/move-fast-break-kings/",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "hash": "b7e9b3cd6ae8809f5014f7697b0a53b7"
+      "title": "6 years of commit visualized",
+      "link": "http://antirez.com/news/98",
+      "source": "<antirez>",
+      "hash": "c4e9183d95b8a48859bd88a8f8f8de9c"
     }
   },
-  "de8ee89f0bdb7da390e5492f988a5051": {
-    "ts": 1796612276.0789428,
+  "a53aff3d2520f0f46610cf94a9b4c77c": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Pluralistic: The Debt Trap (23 Nov 2026)",
-      "link": "https://pluralistic.net/2026/11/23/grasshoppers-v-ants/",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "hash": "de8ee89f0bdb7da390e5492f988a5051"
+      "title": "Recent improvements to Redis Lua scripting",
+      "link": "http://antirez.com/news/97",
+      "source": "<antirez>",
+      "hash": "a53aff3d2520f0f46610cf94a9b4c77c"
     }
   },
-  "801933409ab9ccafa013f2b5188fb817": {
-    "ts": 1796612276.0789428,
+  "4830704904467c56162d5ceb8dbb92e6": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Pluralistic: Lisa Hanawalt's \"I Can't Stop Thinking About Horses and Sex\" (20 Nov 2026)",
-      "link": "https://pluralistic.net/2026/11/20/intrusive-horse-thoughts/",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "hash": "801933409ab9ccafa013f2b5188fb817"
+      "title": "A few things about Redis security",
+      "link": "http://antirez.com/news/96",
+      "source": "<antirez>",
+      "hash": "4830704904467c56162d5ceb8dbb92e6"
     }
   },
-  "281c2e40653936c895e3d67d5bcfab71": {
-    "ts": 1796612276.0789428,
+  "86686286b9cb881e553c4857cdeb59d2": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Pluralistic: How to forfeit one of copyright's best labor policies (19 Nov 2026)",
-      "link": "https://pluralistic.net/2026/11/19/loan-out-companies/",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "hash": "281c2e40653936c895e3d67d5bcfab71"
+      "title": "Moving the Redis community on Reddit",
+      "link": "http://antirez.com/news/95",
+      "source": "<antirez>",
+      "hash": "86686286b9cb881e553c4857cdeb59d2"
     }
   },
-  "0e84a19b57d38d2bdb7ad68d15757471": {
-    "ts": 1796612276.0789428,
+  "89298a99e374e370e2aeba54c5c0c394": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Pluralistic: Enshittifiers groom us for scammers (18 Nov 2026)",
-      "link": "https://pluralistic.net/2026/11/18/malice-v-incompetence/",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "hash": "0e84a19b57d38d2bdb7ad68d15757471"
+      "title": "Clarifications about Redis and Memcached",
+      "link": "http://antirez.com/news/94",
+      "source": "<antirez>",
+      "hash": "89298a99e374e370e2aeba54c5c0c394"
     }
   },
-  "4b7e04028bbb619c9a3dfc895854d40b": {
-    "ts": 1796612276.0789428,
+  "96661674f6615ef638f0e2063a4b1846": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Pluralistic: Remembrance of proteins past (17 Nov 2026)",
-      "link": "https://pluralistic.net/2026/11/17/mississippi-gosh-darn/",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "hash": "4b7e04028bbb619c9a3dfc895854d40b"
+      "title": "Lazy Redis is better Redis",
+      "link": "http://antirez.com/news/93",
+      "source": "<antirez>",
+      "hash": "96661674f6615ef638f0e2063a4b1846"
     }
   },
-  "bf6958df0faa0b0982c45c7c29745569": {
-    "ts": 1796612276.0789428,
+  "f6a25fadfc3c469d593a8c632bea8b1d": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Pluralistic: I told you so (13 Nov 2026)",
-      "link": "https://pluralistic.net/2026/11/13/outlookpocalypse/",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "hash": "bf6958df0faa0b0982c45c7c29745569"
+      "title": "About Redis Sets memory efficiency",
+      "link": "http://antirez.com/news/92",
+      "source": "<antirez>",
+      "hash": "f6a25fadfc3c469d593a8c632bea8b1d"
     }
   },
-  "1e1fdc44e847f741ff06b067502ad3fe": {
-    "ts": 1796612276.0789428,
+  "24dbf88206e71b98f186b492adbc3d97": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Pluralistic: Uber's labor crash (12 Nov 2026)",
-      "link": "https://pluralistic.net/2026/11/12/starvation-wages/",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "hash": "1e1fdc44e847f741ff06b067502ad3fe"
+      "title": "Thanks Pivotal, Hello Redis Labs",
+      "link": "http://antirez.com/news/91",
+      "source": "<antirez>",
+      "hash": "24dbf88206e71b98f186b492adbc3d97"
     }
   },
-  "13a28d1755d9733f5e28b49bc29cbd13": {
-    "ts": 1796612276.0789428,
+  "f5894491c7dc056c1816508d4ea91b3a": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Pluralistic: The EU should go big and hard over border IT failure (10 Nov 2026)",
-      "link": "https://pluralistic.net/2026/11/10/worst-of-all-worlds/",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "hash": "13a28d1755d9733f5e28b49bc29cbd13"
+      "title": "Commit messages are not titles",
+      "link": "http://antirez.com/news/90",
+      "source": "<antirez>",
+      "hash": "f5894491c7dc056c1816508d4ea91b3a"
     }
   },
-  "7fc425fc1d8e2b2339fe8750d27864c4": {
-    "ts": 1796612276.0789428,
+  "d42223cf1318f7bdad5f125e5c2d9c86": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Pluralistic: America cannot undo Trumpism (09 Nov 2026)",
-      "link": "https://pluralistic.net/2026/11/09/brunch-is-canceled-forever/",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "hash": "7fc425fc1d8e2b2339fe8750d27864c4"
+      "title": "Plans for Redis 3.2",
+      "link": "http://antirez.com/news/89",
+      "source": "<antirez>",
+      "hash": "d42223cf1318f7bdad5f125e5c2d9c86"
     }
   },
-  "a80960a40289d447f65c9b10bce5fad7": {
-    "ts": 1796612276.0789428,
+  "30300945b5c943cc304d7fd24401876f": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Pluralistic: JS Tan and Clarissa Redwine's \"Against Tech Oligarchy\" (07 Nov 2026)",
-      "link": "https://pluralistic.net/2026/11/07/aeiou-but-sometimes-why/",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "hash": "a80960a40289d447f65c9b10bce5fad7"
+      "title": "Adventures in message queues",
+      "link": "http://antirez.com/news/88",
+      "source": "<antirez>",
+      "hash": "30300945b5c943cc304d7fd24401876f"
     }
   },
-  "35763849479cf4b06a2112f8be9bc20e": {
-    "ts": 1796612276.0789428,
+  "7add75763e78494abdfcbb150408338d": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Pluralistic: Without CDA 230, Facebook will own the internet forever (05 Nov 2026)",
-      "link": "https://pluralistic.net/2026/11/05/see-you-in-court/",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "hash": "35763849479cf4b06a2112f8be9bc20e"
+      "title": "Redis Conference 2015",
+      "link": "http://antirez.com/news/87",
+      "source": "<antirez>",
+      "hash": "7add75763e78494abdfcbb150408338d"
     }
   },
-  "2cf974811f3aabc4d4ddbb8087545913": {
-    "ts": 1796612276.0789428,
+  "2f66dc722f4c2538e238705f557362b0": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Pluralistic: The AI fatfinger economy has come for my receipts app (04 Nov 2026)",
-      "link": "https://pluralistic.net/2026/11/04/genius-scan-is-neither/",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "hash": "2cf974811f3aabc4d4ddbb8087545913"
+      "title": "Side projects",
+      "link": "http://antirez.com/news/86",
+      "source": "<antirez>",
+      "hash": "2f66dc722f4c2538e238705f557362b0"
     }
   },
-  "e9fa2cb25a3a27fd8b194b37a8334e27": {
-    "ts": 1796612276.0789428,
+  "816284b89fc90bc6ac259cfe265b866f": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Pluralistic: Separable (03 Nov 2026)",
-      "link": "https://pluralistic.net/2026/11/03/nobody-is-home/",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "hash": "e9fa2cb25a3a27fd8b194b37a8334e27"
+      "title": "Why we don’t have benchmarks comparing Redis with other DBs",
+      "link": "http://antirez.com/news/85",
+      "source": "<antirez>",
+      "hash": "816284b89fc90bc6ac259cfe265b866f"
     }
   },
-  "478f07e782cf36d34f31a5d7dd852c90": {
-    "ts": 1796612276.0789428,
+  "7475f0d0d951a1f19b929eac194fb145": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Pluralistic: Autodoxing (02 Nov 2026)",
-      "link": "https://pluralistic.net/2026/11/02/agony-verification/",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "hash": "478f07e782cf36d34f31a5d7dd852c90"
+      "title": "Redis latency spikes and the Linux kernel: a few more details",
+      "link": "http://antirez.com/news/84",
+      "source": "<antirez>",
+      "hash": "7475f0d0d951a1f19b929eac194fb145"
     }
   },
-  "7d6b5d4df81c3d97bb3cf1561edde761": {
-    "ts": 1796612276.0789428,
+  "669bb33d255fbfc7c24c0ece2143a617": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Pluralistic: Formalities (31 Oct 2026)",
-      "link": "https://pluralistic.net/2026/10/31/burn-berne/",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "hash": "7d6b5d4df81c3d97bb3cf1561edde761"
+      "title": "Redis latency spikes and the 99th percentile",
+      "link": "http://antirez.com/news/83",
+      "source": "<antirez>",
+      "hash": "669bb33d255fbfc7c24c0ece2143a617"
     }
   },
-  "ca8657a0b2234cd420f960e5bc11fc07": {
-    "ts": 1796612276.0789428,
+  "eeb3710ddf506097cec36200ed64879a": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Pluralistic: Agents vs ecommerce (28 Oct 2026)",
-      "link": "https://pluralistic.net/2026/10/28/principle-agent-problem/",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "hash": "ca8657a0b2234cd420f960e5bc11fc07"
+      "title": "This is why I  can’t have conversations using Twitter",
+      "link": "http://antirez.com/news/82",
+      "source": "<antirez>",
+      "hash": "eeb3710ddf506097cec36200ed64879a"
     }
   },
-  "f1a44a20fd3232f944f5ebff9eccb104": {
-    "ts": 1796612276.0789428,
+  "b4b5214e7fb23f645225533c1009cc1b": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Pluralistic: History is something you do (27 Oct 2026)",
-      "link": "https://pluralistic.net/2026/10/27/tied-to-the-tracks/",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "hash": "f1a44a20fd3232f944f5ebff9eccb104"
+      "title": "Diskless replication: a few design notes.",
+      "link": "http://antirez.com/news/81",
+      "source": "<antirez>",
+      "hash": "b4b5214e7fb23f645225533c1009cc1b"
     }
   },
-  "b0a147a3a3a2e46cbbd59b49bce4291e": {
-    "ts": 1796612276.0789428,
+  "befa67af789bfc09c3fc688788f27499": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Pluralistic: Sovereign citizens, but for news (26 Oct 2026)",
-      "link": "https://pluralistic.net/2026/10/26/abandon-hope/",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "hash": "b0a147a3a3a2e46cbbd59b49bce4291e"
+      "title": "A few arguments about Redis Sentinel properties and fail scenarios.",
+      "link": "http://antirez.com/news/80",
+      "source": "<antirez>",
+      "hash": "befa67af789bfc09c3fc688788f27499"
     }
   },
-  "9118db6c486ddecbb4c216eaf3b55adb": {
-    "ts": 1796612276.0789428,
+  "629232042b0faba0cdbafb5897fbae25": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Pluralistic: Critique and writing (23 Oct 2026)",
-      "link": "https://pluralistic.net/2026/10/23/better-to-give/",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "hash": "9118db6c486ddecbb4c216eaf3b55adb"
+      "title": "Redis cluster, no longer vaporware.",
+      "link": "http://antirez.com/news/79",
+      "source": "<antirez>",
+      "hash": "629232042b0faba0cdbafb5897fbae25"
     }
   },
-  "dde04163e2b79395ecfb7950be6753aa": {
-    "ts": 1796612276.0789428,
+  "247a0739a79784cf083c3844d80cc7ff": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Pluralistic: Adversarial interoperability is a team sport (21 Oct 2026)",
-      "link": "https://pluralistic.net/2026/10/21/brittle-individualism/",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "hash": "dde04163e2b79395ecfb7950be6753aa"
+      "title": "Queues and databases",
+      "link": "http://antirez.com/news/78",
+      "source": "<antirez>",
+      "hash": "247a0739a79784cf083c3844d80cc7ff"
     }
   },
-  "ee5cf9e087e79249c213cd5328433ef5": {
-    "ts": 1796612276.0789428,
+  "e7c2328e522740d60dec2c6570a15a98": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Every Book I Read in the Last Year",
-      "link": "https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/",
+      "title": "A proposal for more reliable locks using Redis",
+      "link": "http://antirez.com/news/77",
+      "source": "<antirez>",
+      "hash": "e7c2328e522740d60dec2c6570a15a98"
+    }
+  },
+  "202d1e570d546f7e224bd4326c1c81f0": {
+    "ts": 1796714548.002334,
+    "processed": false,
+    "data": {
+      "title": "Using Heartbleed as a starting point",
+      "link": "http://antirez.com/news/76",
+      "source": "<antirez>",
+      "hash": "202d1e570d546f7e224bd4326c1c81f0"
+    }
+  },
+  "a969cb66bee94bcc99b44d2ba534bca1": {
+    "ts": 1796714548.002334,
+    "processed": false,
+    "data": {
+      "title": "Redis new data structure: the HyperLogLog",
+      "link": "http://antirez.com/news/75",
+      "source": "<antirez>",
+      "hash": "a969cb66bee94bcc99b44d2ba534bca1"
+    }
+  },
+  "cb97d1fb5f29450ae0a86a170064b66b": {
+    "ts": 1796714548.002334,
+    "processed": false,
+    "data": {
+      "title": "Fascinating little programs",
+      "link": "http://antirez.com/news/74",
+      "source": "<antirez>",
+      "hash": "cb97d1fb5f29450ae0a86a170064b66b"
+    }
+  },
+  "2ec6b21f18419f9a2eec9dd378dbfd2b": {
+    "ts": 1796714548.002334,
+    "processed": false,
+    "data": {
+      "title": "What is performance?",
+      "link": "http://antirez.com/news/73",
+      "source": "<antirez>",
+      "hash": "2ec6b21f18419f9a2eec9dd378dbfd2b"
+    }
+  },
+  "e6fa3b4df33a1c6b35dfb9913b60b39f": {
+    "ts": 1796714548.002334,
+    "processed": false,
+    "data": {
+      "title": "We Are Still Trying to Hire Software Engineers",
+      "link": "https://idiallo.com/blog/we-are-still-hiring-software-engineers",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "hash": "e6fa3b4df33a1c6b35dfb9913b60b39f"
+    }
+  },
+  "ed1326c1103fd56a5c4e124c04826ad4": {
+    "ts": 1796714548.002334,
+    "processed": false,
+    "data": {
+      "title": "Another company I've never heard of lost my Data",
+      "link": "https://idiallo.com/byte-size/another-company-lost-my-data-and-free-credit-monitoring",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "hash": "ed1326c1103fd56a5c4e124c04826ad4"
+    }
+  },
+  "bcefbf9b230fca540f4beaedc8919e82": {
+    "ts": 1796714548.002334,
+    "processed": false,
+    "data": {
+      "title": "SO Is Back! No, Not Stack Overflow, but Its Spirit",
+      "link": "https://idiallo.com/byte-size/stackoverflow-is-back-in-spirit",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "hash": "bcefbf9b230fca540f4beaedc8919e82"
+    }
+  },
+  "79cddb80915d3b7c71076cbddb94dc12": {
+    "ts": 1796714548.002334,
+    "processed": false,
+    "data": {
+      "title": "People will lose their jobs over GTA 6",
+      "link": "https://idiallo.com/blog/losing-your-job-over-a-video-game",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "hash": "79cddb80915d3b7c71076cbddb94dc12"
+    }
+  },
+  "ff4b5be1222807d441de5356735fcc56": {
+    "ts": 1796714548.002334,
+    "processed": false,
+    "data": {
+      "title": "So you want to buy AI for your company",
+      "link": "https://idiallo.com/byte-size/buying-ai-for-your-company",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "hash": "ff4b5be1222807d441de5356735fcc56"
+    }
+  },
+  "958111ec2c2b25c19ea328071eef2538": {
+    "ts": 1796714548.002334,
+    "processed": false,
+    "data": {
+      "title": "Writing English is Solved",
+      "link": "https://idiallo.com/byte-size/english-is-solved",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "hash": "958111ec2c2b25c19ea328071eef2538"
+    }
+  },
+  "6cdf705fe388b7815095a2e3d402211d": {
+    "ts": 1796714548.002334,
+    "processed": false,
+    "data": {
+      "title": "It's unbreakable in theory",
+      "link": "https://idiallo.com/byte-size/unbreakable-in-theory",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "hash": "6cdf705fe388b7815095a2e3d402211d"
+    }
+  },
+  "88d5cbfd1bc62d40801c78accda7b81f": {
+    "ts": 1796714548.002334,
+    "processed": false,
+    "data": {
+      "title": "Goodhart's Law, but We Already Spent All Our Money",
+      "link": "https://idiallo.com/blog/we-spent-all-our-money-goodharts-law",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "hash": "88d5cbfd1bc62d40801c78accda7b81f"
+    }
+  },
+  "ee13b73b186f7ae018c84e350d70b75d": {
+    "ts": 1796714548.002334,
+    "processed": false,
+    "data": {
+      "title": "Prove you are not a child",
+      "link": "https://idiallo.com/blog/prove-you-are-not-a-child",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "hash": "ee13b73b186f7ae018c84e350d70b75d"
+    }
+  },
+  "b1f90b259a0899dc6865df9c6258d9ae": {
+    "ts": 1796714548.002334,
+    "processed": false,
+    "data": {
+      "title": "College will only cost $20 a month",
+      "link": "https://idiallo.com/blog/college-will-cost-20-dollars",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "hash": "b1f90b259a0899dc6865df9c6258d9ae"
+    }
+  },
+  "fde676034889d36bdc1ed2b4ca448324": {
+    "ts": 1796714548.002334,
+    "processed": false,
+    "data": {
+      "title": "Horrible public key tricks:",
+      "link": "https://maurycyz.com/projects/badcert/",
+      "source": "Maurycy's Blog",
+      "hash": "fde676034889d36bdc1ed2b4ca448324"
+    }
+  },
+  "26fd5daa674382548b3838b917618ad1": {
+    "ts": 1796714548.002334,
+    "processed": false,
+    "data": {
+      "title": "A bit about email",
+      "link": "https://maurycyz.com/misc/email/",
+      "source": "Maurycy's Blog",
+      "hash": "26fd5daa674382548b3838b917618ad1"
+    }
+  },
+  "8885b7efab67845397f8b9f70be5ad1c": {
+    "ts": 1796714548.002334,
+    "processed": false,
+    "data": {
+      "title": "Some thoughts on hosting email",
+      "link": "https://maurycyz.com/misc/email_thoughts/",
+      "source": "Maurycy's Blog",
+      "hash": "8885b7efab67845397f8b9f70be5ad1c"
+    }
+  },
+  "db148c4d411c2e79422919902e546791": {
+    "ts": 1796714548.002334,
+    "processed": false,
+    "data": {
+      "title": "Pluralistic: Ben Hatke's \"Home/World\" (07 Dec 2026)",
+      "link": "https://pluralistic.net/2026/12/07/phineas-fogged/",
+      "source": "Pluralistic: Daily links from Cory Doctorow",
+      "hash": "db148c4d411c2e79422919902e546791"
+    }
+  },
+  "8358fa5cfc3ad6096b96d910f94e4dda": {
+    "ts": 1796714548.002334,
+    "processed": false,
+    "data": {
+      "title": "Pluralistic: Californians have the legal right to bypass customer service chatbots (05 Dec 2026)",
+      "link": "https://pluralistic.net/2026/12/05/thank-you-come-again/",
+      "source": "Pluralistic: Daily links from Cory Doctorow",
+      "hash": "8358fa5cfc3ad6096b96d910f94e4dda"
+    }
+  },
+  "107063c2a4374316a7f43b493a015c26": {
+    "ts": 1796714548.002334,
+    "processed": false,
+    "data": {
+      "title": "Gadget Review: Smart Clock Pro Ultra - Mini WiFi Display ★★★★⯪",
+      "link": "https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/",
       "source": "Terence Eden’s Blog",
-      "hash": "ee5cf9e087e79249c213cd5328433ef5"
+      "hash": "107063c2a4374316a7f43b493a015c26"
     }
   },
-  "9cd195d251c16b548fe5a478cb91e727": {
-    "ts": 1796612276.0789428,
+  "8cdb5f91efd7d81a76f444605d26915d": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Gadget Review: Emergency Radio + Solar + Hand Crank = DAB376BT ★★★⯪☆",
-      "link": "https://shkspr.mobi/blog/2026/12/gadget-review-emergency-radio-solar-hand-crank-dab376bt/",
+      "title": "Book Review: Be Funny or Die - How Comedy Works and Why It Matters by Joel Morris ★★★★☆",
+      "link": "https://shkspr.mobi/blog/2026/12/book-review-be-funny-or-die-how-comedy-works-and-why-it-matters-by-joel-morris/",
       "source": "Terence Eden’s Blog",
-      "hash": "9cd195d251c16b548fe5a478cb91e727"
+      "hash": "8cdb5f91efd7d81a76f444605d26915d"
     }
   },
-  "6e9602ecc5be09cb919e3495653e726d": {
-    "ts": 1796612276.0789428,
+  "1191d8ede60fa08a60ea0a9cf02f4252": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "The Internet of Letterboxes - ZG-102ZM review ★★★☆☆",
-      "link": "https://shkspr.mobi/blog/2026/12/the-internet-of-letterboxes-zg-102zm-review/",
+      "title": "Connect a USB Zigbee Device to HAOS",
+      "link": "https://shkspr.mobi/blog/2026/11/connect-a-usb-zigbee-device-to-haos/",
       "source": "Terence Eden’s Blog",
-      "hash": "6e9602ecc5be09cb919e3495653e726d"
+      "hash": "1191d8ede60fa08a60ea0a9cf02f4252"
     }
   },
-  "604d4654301751a15b176e3ba8e43199": {
-    "ts": 1796612276.0789428,
+  "90dbd050ec15a39c837e06d781b7162d": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "",
-      "link": "https://shkspr.mobi/blog/2026/12/invisible-blog-posts/",
+      "title": "Theatre Review: FORT – a new opera ★★★☆☆",
+      "link": "https://shkspr.mobi/blog/2026/11/theatre-review-fort-a-new-opera/",
       "source": "Terence Eden’s Blog",
-      "hash": "604d4654301751a15b176e3ba8e43199"
+      "hash": "90dbd050ec15a39c837e06d781b7162d"
     }
   },
-  "9720a668515c272f0282b0eb32b292ee": {
-    "ts": 1796612276.0789428,
+  "c3e866bd885bf0bdd0dfc7b17a12ff6f": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Gadget Review: Meross MS700 and MS220 - paired with MSH450P ★⯪☆☆☆",
-      "link": "https://shkspr.mobi/blog/2026/12/gadget-review-meross-ms700-and-ms220-paired-with-msh450p/",
+      "title": "Once More Unto The Breach - Another Year In Review",
+      "link": "https://shkspr.mobi/blog/2026/11/once-more-unto-the-breach-another-year-in-review/",
       "source": "Terence Eden’s Blog",
-      "hash": "9720a668515c272f0282b0eb32b292ee"
+      "hash": "c3e866bd885bf0bdd0dfc7b17a12ff6f"
     }
   },
-  "5d183ad51082283bf5358f857eb9b45b": {
-    "ts": 1796612276.0789428,
+  "fbc1c235706b5216c5485d5e6b2acfc9": {
+    "ts": 1796714548.002334,
     "processed": false,
     "data": {
-      "title": "Concert Review: in the dark PULSE under Cutty Sark ★★★★★",
-      "link": "https://shkspr.mobi/blog/2026/11/concert-review-in-the-dark-pulse-under-cutty-sark/",
-      "source": "Terence Eden’s Blog",
-      "hash": "5d183ad51082283bf5358f857eb9b45b"
-    }
-  },
-  "16d47e3eaa30a4f475be59b3edd9c49e": {
-    "ts": 1796612276.0789428,
-    "processed": false,
-    "data": {
-      "title": "Your family should have a shared two-factor authentication code",
-      "link": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
-      "source": "Terence Eden’s Blog",
-      "hash": "16d47e3eaa30a4f475be59b3edd9c49e"
-    }
-  },
-  "684b6fb7a10bc24c908c1626df2ca1c2": {
-    "ts": 1796612276.0789428,
-    "processed": false,
-    "data": {
-      "title": "Theatre Review: Angels in America Part Two - Perestroika ★★★★★",
-      "link": "https://shkspr.mobi/blog/2026/11/theatre-review-angels-in-america-part-two-perestroika/",
-      "source": "Terence Eden’s Blog",
-      "hash": "684b6fb7a10bc24c908c1626df2ca1c2"
-    }
-  },
-  "dab3ae89b33adc5e3c4c7719eb3e7c2e": {
-    "ts": 1796612276.0789428,
-    "processed": false,
-    "data": {
-      "title": "Gadget Review: WiFi Carbon Monoxide Alarm (JKD-625W) ★★★★⯪",
-      "link": "https://shkspr.mobi/blog/2026/11/gadget-review-wifi-carbon-monoxide-alarm-jkd-625w/",
-      "source": "Terence Eden’s Blog",
-      "hash": "dab3ae89b33adc5e3c4c7719eb3e7c2e"
-    }
-  },
-  "8988c3575d241c69d57774bb7a547cf4": {
-    "ts": 1796612276.0789428,
-    "processed": false,
-    "data": {
-      "title": "OGP Image Format Support on Major Sites and Apps",
-      "link": "https://shkspr.mobi/blog/2026/11/ogp-image-format-support-on-major-sites-and-apps/",
-      "source": "Terence Eden’s Blog",
-      "hash": "8988c3575d241c69d57774bb7a547cf4"
-    }
-  },
-  "6cb80e93c5aa3652a606d972919161b5": {
-    "ts": 1796612276.0789428,
-    "processed": false,
-    "data": {
-      "title": "Book Review: Slow Gods by Claire North ★★★★⯪",
-      "link": "https://shkspr.mobi/blog/2026/11/book-review-slow-gods-by-claire-north/",
-      "source": "Terence Eden’s Blog",
-      "hash": "6cb80e93c5aa3652a606d972919161b5"
-    }
-  },
-  "94371d9950e0dbbf7c8f7b198868826b": {
-    "ts": 1796612276.0789428,
-    "processed": false,
-    "data": {
-      "title": "Virgin Media Hub 5 API",
-      "link": "https://shkspr.mobi/blog/2026/11/virgin-media-hub-5-api/",
-      "source": "Terence Eden’s Blog",
-      "hash": "94371d9950e0dbbf7c8f7b198868826b"
-    }
-  },
-  "088f48e686a4b5c56023db1faf5f0c91": {
-    "ts": 1796612276.0789428,
-    "processed": false,
-    "data": {
-      "title": "Gadget Review: Cheap Zigbee Environmental Sensors ★★★☆☆",
-      "link": "https://shkspr.mobi/blog/2026/11/gadget-review-cheap-zigbee-environmental-sensors/",
-      "source": "Terence Eden’s Blog",
-      "hash": "088f48e686a4b5c56023db1faf5f0c91"
-    }
-  },
-  "ce60b369116587f519b892a07ca75ee6": {
-    "ts": 1796612276.0789428,
-    "processed": false,
-    "data": {
-      "title": "I don't enjoy being pampered",
-      "link": "https://shkspr.mobi/blog/2026/11/i-dont-enjoy-being-pampered/",
-      "source": "Terence Eden’s Blog",
-      "hash": "ce60b369116587f519b892a07ca75ee6"
-    }
-  },
-  "523ae9f926901ff1766895db83e0efec": {
-    "ts": 1796612276.0789428,
-    "processed": false,
-    "data": {
-      "title": "Relicensing to CC BY-SA and making it visible in Schema metadata",
-      "link": "https://shkspr.mobi/blog/2026/11/relicensing-to-cc-by-sa-and-making-it-visible-in-schema-metadata/",
-      "source": "Terence Eden’s Blog",
-      "hash": "523ae9f926901ff1766895db83e0efec"
-    }
-  },
-  "f51df01d602bfd8cfe117c4f34f091b7": {
-    "ts": 1796612276.0789428,
-    "processed": false,
-    "data": {
-      "title": "Pledging Another $400,000 to the Zig Software Foundation",
-      "link": "https://mitchellh.com/writing/zig-donation-2026",
+      "title": "Libghostty 1.0",
+      "link": "https://mitchellh.com/writing/libghostty-1-0",
       "source": "Mitchell Hashimoto",
-      "hash": "f51df01d602bfd8cfe117c4f34f091b7"
-    }
-  },
-  "89eae6eebb45b8a1a53dc21979488d82": {
-    "ts": 1796612276.0789428,
-    "processed": false,
-    "data": {
-      "title": "Ghostty Is Leaving GitHub",
-      "link": "https://mitchellh.com/writing/ghostty-leaving-github",
-      "source": "Mitchell Hashimoto",
-      "hash": "89eae6eebb45b8a1a53dc21979488d82"
-    }
-  },
-  "dc1de0519785011507ff755bf858f628": {
-    "ts": 1796612276.0789428,
-    "processed": false,
-    "data": {
-      "title": "Simdutf Can Now Be Used Without libc++ or libc++abi",
-      "link": "https://mitchellh.com/writing/simdutf-no-libcxx",
-      "source": "Mitchell Hashimoto",
-      "hash": "dc1de0519785011507ff755bf858f628"
-    }
-  },
-  "42ecbe77e72dacceae59c408dc081175": {
-    "ts": 1796612276.0789428,
-    "processed": false,
-    "data": {
-      "title": "The Building Block Economy",
-      "link": "https://mitchellh.com/writing/building-block-economy",
-      "source": "Mitchell Hashimoto",
-      "hash": "42ecbe77e72dacceae59c408dc081175"
-    }
-  },
-  "cece43d75662f518b9bea7f22b1b319c": {
-    "ts": 1796612276.0789428,
-    "processed": false,
-    "data": {
-      "title": "My AI Adoption Journey",
-      "link": "https://mitchellh.com/writing/my-ai-adoption-journey",
-      "source": "Mitchell Hashimoto",
-      "hash": "cece43d75662f518b9bea7f22b1b319c"
-    }
-  },
-  "6021fe649cc11c81482ec903281ee234": {
-    "ts": 1796612276.0789428,
-    "processed": false,
-    "data": {
-      "title": "Don't Trip[wire] Yourself: Testing Error Recovery in Zig",
-      "link": "https://mitchellh.com/writing/tripwire",
-      "source": "Mitchell Hashimoto",
-      "hash": "6021fe649cc11c81482ec903281ee234"
-    }
-  },
-  "77e9020ec035b2ec1ada690468d3d256": {
-    "ts": 1796612276.0789428,
-    "processed": false,
-    "data": {
-      "title": "Finding and Fixing Ghostty's Largest Memory Leak",
-      "link": "https://mitchellh.com/writing/ghostty-memory-leak-fix",
-      "source": "Mitchell Hashimoto",
-      "hash": "77e9020ec035b2ec1ada690468d3d256"
-    }
-  },
-  "0165e4541a285c23387e381a3102ca61": {
-    "ts": 1796612276.0789428,
-    "processed": false,
-    "data": {
-      "title": "Ghostty Is Now Non-Profit",
-      "link": "https://mitchellh.com/writing/ghostty-non-profit",
-      "source": "Mitchell Hashimoto",
-      "hash": "0165e4541a285c23387e381a3102ca61"
-    }
-  },
-  "14c72bcf1d52480d427a0416f8f0fd45": {
-    "ts": 1796612276.0789428,
-    "processed": false,
-    "data": {
-      "title": "Vibing a Non-Trivial Ghostty Feature",
-      "link": "https://mitchellh.com/writing/non-trivial-vibing",
-      "source": "Mitchell Hashimoto",
-      "hash": "14c72bcf1d52480d427a0416f8f0fd45"
-    }
-  },
-  "68f59a1031464f57a57e6e8c396f2425": {
-    "ts": 1796612276.0789428,
-    "processed": false,
-    "data": {
-      "title": "Zig Builds Are Getting Faster",
-      "link": "https://mitchellh.com/writing/zig-builds-getting-faster",
-      "source": "Mitchell Hashimoto",
-      "hash": "68f59a1031464f57a57e6e8c396f2425"
-    }
-  },
-  "41b2823973c8363212d787d7fa7d6940": {
-    "ts": 1796612276.0789428,
-    "processed": false,
-    "data": {
-      "title": "Libghostty Is Coming",
-      "link": "https://mitchellh.com/writing/libghostty-is-coming",
-      "source": "Mitchell Hashimoto",
-      "hash": "41b2823973c8363212d787d7fa7d6940"
+      "hash": "fbc1c235706b5216c5485d5e6b2acfc9"
     }
   }
 }
