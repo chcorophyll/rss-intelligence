@@ -1,24 +1,4 @@
 {
-  "d7e5cf02c8228094c35d1022ec9d40a9": {
-    "ts": 1794889063.2473497,
-    "processed": true
-  },
-  "757898b2b12cb488762c86230fe1fba5": {
-    "ts": 1794889063.2473497,
-    "processed": true
-  },
-  "6fc6a650ed1707fdc04b2633881658ee": {
-    "ts": 1794889063.2473497,
-    "processed": true
-  },
-  "9e571afe9470d8baa0272f23913e0cc5": {
-    "ts": 1794889063.2473497,
-    "processed": true
-  },
-  "d3645d87b74808c299ca09e67b00b33c": {
-    "ts": 1794889063.2473497,
-    "processed": true
-  },
   "1f643769f40b75cc5a7b4cab4b1100df": {
     "ts": 1794971811.6467988,
     "processed": true
@@ -2043,504 +2023,556 @@
     "ts": 1797472848.7234066,
     "processed": true
   },
-  "41d6314586ce76d55edaf6c3b3af8fce": {
-    "ts": 1797472808.1848416,
+  "a1d9c05ac434a4bdd89dbf3aa0b36032": {
+    "ts": 1797556182.946995,
+    "processed": true
+  },
+  "5f7b891e3dd4d62f3168c4e9d14b9d65": {
+    "ts": 1797556182.946995,
+    "processed": true
+  },
+  "3de8b62cd6fc4c4a4b0c022bd82d0a14": {
+    "ts": 1797556182.946995,
+    "processed": true
+  },
+  "197fd5f6ab61b130af4e9584e1fb2988": {
+    "ts": 1797556182.946995,
+    "processed": true
+  },
+  "79b08d845db5c12ae17037f82d671f4e": {
+    "ts": 1797556182.946995,
+    "processed": true
+  },
+  "9bdc3fedec4e8e4210d74c7e41080eea": {
+    "ts": 1797556182.946995,
+    "processed": true
+  },
+  "e6106cbccdc2e7393c479048a4e975eb": {
+    "ts": 1797556182.946995,
+    "processed": true
+  },
+  "c2468c9a7541935347dd4e0794c80e15": {
+    "ts": 1797556182.946995,
+    "processed": true
+  },
+  "43af4be129f7e9935a039085e971f3d7": {
+    "ts": 1797556182.946995,
+    "processed": true
+  },
+  "78b601aa651c7c5d80e48bbcd1fbfb2d": {
+    "ts": 1797556182.946995,
+    "processed": true
+  },
+  "3ed1ae05eb6815dd83509b37553d48a2": {
+    "ts": 1797556182.946995,
+    "processed": true
+  },
+  "5981cca5d18eb54382f0f13f49abe681": {
+    "ts": 1797556182.946995,
+    "processed": true
+  },
+  "dc8be61a45d5739c79d0295510d6d710": {
+    "ts": 1797556182.946995,
+    "processed": true
+  },
+  "892920f00808797c8227d5dd90a97c79": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "You Have to Feel It",
-      "link": "https://mitchellh.com/writing/feel-it",
+      "title": "Simple Self-Sovereign OpenBadges (V2)",
+      "link": "https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges/",
+      "source": "Terence Eden’s Blog",
+      "hash": "892920f00808797c8227d5dd90a97c79"
+    }
+  },
+  "107063c2a4374316a7f43b493a015c26": {
+    "ts": 1797556143.0628502,
+    "processed": false,
+    "data": {
+      "title": "Gadget Review: Smart Clock Pro Ultra - Mini WiFi Display ★★★★⯪",
+      "link": "https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/",
+      "source": "Terence Eden’s Blog",
+      "hash": "107063c2a4374316a7f43b493a015c26"
+    }
+  },
+  "8cdb5f91efd7d81a76f444605d26915d": {
+    "ts": 1797556143.0628502,
+    "processed": false,
+    "data": {
+      "title": "Book Review: Be Funny or Die - How Comedy Works and Why It Matters by Joel Morris ★★★★☆",
+      "link": "https://shkspr.mobi/blog/2026/12/book-review-be-funny-or-die-how-comedy-works-and-why-it-matters-by-joel-morris/",
+      "source": "Terence Eden’s Blog",
+      "hash": "8cdb5f91efd7d81a76f444605d26915d"
+    }
+  },
+  "fbc1c235706b5216c5485d5e6b2acfc9": {
+    "ts": 1797556143.0628502,
+    "processed": false,
+    "data": {
+      "title": "Libghostty 1.0",
+      "link": "https://mitchellh.com/writing/libghostty-1-0",
       "source": "Mitchell Hashimoto",
-      "hash": "41d6314586ce76d55edaf6c3b3af8fce"
+      "hash": "fbc1c235706b5216c5485d5e6b2acfc9"
     }
   },
-  "b542e9d19f2f1027b67e9611921ecb6d": {
-    "ts": 1797472808.1848416,
+  "d5b6626b46a17b3bedcf957da70ff551": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Advice for Tech Non-Profits",
-      "link": "https://mitchellh.com/writing/advice-for-tech-nonprofits",
+      "title": "Ghostty 1.0 is Coming",
+      "link": "https://mitchellh.com/writing/ghostty-is-coming",
       "source": "Mitchell Hashimoto",
-      "hash": "b542e9d19f2f1027b67e9611921ecb6d"
+      "hash": "d5b6626b46a17b3bedcf957da70ff551"
     }
   },
-  "ed802785e36e24257fd66d280fd19f57": {
-    "ts": 1797472808.1848416,
+  "1dc5f3e49c41c3989038cf28b6582fdf": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "We Rewrote the Ghostty GTK Application",
-      "link": "https://mitchellh.com/writing/ghostty-gtk-rewrite",
+      "title": "Pledging $300,000 to the Zig Software Foundation",
+      "link": "https://mitchellh.com/writing/zig-donation",
       "source": "Mitchell Hashimoto",
-      "hash": "ed802785e36e24257fd66d280fd19f57"
+      "hash": "1dc5f3e49c41c3989038cf28b6582fdf"
     }
   },
-  "96c16db188889ff0ff75e460d45f3dc7": {
-    "ts": 1797472808.1848416,
+  "2930fd290209da000f02b0c6f6fab754": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "\"As Code\"",
-      "link": "https://mitchellh.com/writing/as-code",
+      "title": "Tagged Union Subsets with Comptime in Zig",
+      "link": "https://mitchellh.com/writing/zig-comptime-tagged-union-subset",
       "source": "Mitchell Hashimoto",
-      "hash": "96c16db188889ff0ff75e460d45f3dc7"
+      "hash": "2930fd290209da000f02b0c6f6fab754"
     }
   },
-  "1fdea173f53ce2ea65ed9d0b20b8ea27": {
-    "ts": 1797472808.1848416,
+  "069575c827fa7665b0e5ccdba416c4a5": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Welcoming Ghostty Subsystem Maintainers",
-      "link": "https://mitchellh.com/writing/ghostty-subsystem-maintainers",
+      "title": "Conditionally Disabling Code with Comptime in Zig",
+      "link": "https://mitchellh.com/writing/zig-comptime-conditional-disable",
       "source": "Mitchell Hashimoto",
-      "hash": "1fdea173f53ce2ea65ed9d0b20b8ea27"
+      "hash": "069575c827fa7665b0e5ccdba416c4a5"
     }
   },
-  "8911499a749fff39abc3c990d438375f": {
-    "ts": 1797472808.1848416,
+  "92dee3360b1ebe136e31ba628820c2a5": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Ghostty: Reflecting on Reaching 1.0",
-      "link": "https://mitchellh.com/writing/ghostty-1-0-reflection",
+      "title": "Joining Polar as an Advisor",
+      "link": "https://mitchellh.com/writing/polar",
       "source": "Mitchell Hashimoto",
-      "hash": "8911499a749fff39abc3c990d438375f"
+      "hash": "92dee3360b1ebe136e31ba628820c2a5"
     }
   },
-  "193918072e1ce1a2f836f7d9f734c702": {
-    "ts": 1797472808.1848416,
+  "b32ca05d6609a03ab8771c1ffd7ee473": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Why is the human body so crap except for the liver?",
-      "link": "https://dynomight.net/liver/",
-      "source": "DYNOMIGHT",
-      "hash": "193918072e1ce1a2f836f7d9f734c702"
+      "title": "Ghostty Devlog 006",
+      "link": "https://mitchellh.com/writing/ghostty-devlog-006",
+      "source": "Mitchell Hashimoto",
+      "hash": "b32ca05d6609a03ab8771c1ffd7ee473"
     }
   },
-  "9069eb8c5e9c40a1004f6959a3b19e16": {
-    "ts": 1797472808.1848416,
+  "bcaf2306adba3dd7d02283159e2bb127": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Thoughts I had while reading your comment",
-      "link": "https://dynomight.net/comment/",
-      "source": "DYNOMIGHT",
-      "hash": "9069eb8c5e9c40a1004f6959a3b19e16"
+      "title": "Ghostty Devlog 005",
+      "link": "https://mitchellh.com/writing/ghostty-devlog-005",
+      "source": "Mitchell Hashimoto",
+      "hash": "bcaf2306adba3dd7d02283159e2bb127"
     }
   },
-  "5aeed9b538c5fbef980c3cd3d7fc8e81": {
-    "ts": 1797472808.1848416,
+  "f0bdf237b81ad7e9ab1f03e2e132bcb0": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Indirect lessons from human alignment",
-      "link": "https://dynomight.net/human-alignment/",
-      "source": "DYNOMIGHT",
-      "hash": "5aeed9b538c5fbef980c3cd3d7fc8e81"
+      "title": "Grapheme Clusters and Terminal Emulators",
+      "link": "https://mitchellh.com/writing/grapheme-clusters-in-terminals",
+      "source": "Mitchell Hashimoto",
+      "hash": "f0bdf237b81ad7e9ab1f03e2e132bcb0"
     }
   },
-  "dc77fa3dd7f3c4501ac80e03da774284": {
-    "ts": 1797472808.1848416,
+  "22a84be62baa4b39ff68420aef5eed94": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "So you want to use plants to reduce indoor CO₂",
-      "link": "https://dynomight.net/plants/",
-      "source": "DYNOMIGHT",
-      "hash": "dc77fa3dd7f3c4501ac80e03da774284"
+      "title": "Reorient GitHub Pull Requests Around Changesets",
+      "link": "https://mitchellh.com/writing/github-changesets",
+      "source": "Mitchell Hashimoto",
+      "hash": "22a84be62baa4b39ff68420aef5eed94"
     }
   },
-  "9f0c8a7466a3e20741166f3ec7b02b8d": {
-    "ts": 1797472808.1848416,
+  "11955a178e8a26bae870e79044c7f94d": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Does every question mark deserve a Betteridge?",
-      "link": "https://dynomight.net/betteridge/",
-      "source": "DYNOMIGHT",
-      "hash": "9f0c8a7466a3e20741166f3ec7b02b8d"
+      "title": "Ghostty Devlog 004",
+      "link": "https://mitchellh.com/writing/ghostty-devlog-004",
+      "source": "Mitchell Hashimoto",
+      "hash": "11955a178e8a26bae870e79044c7f94d"
     }
   },
-  "9074bc9ad4ec4387b60c47beffcf692a": {
-    "ts": 1797472808.1848416,
+  "2c6cc976eb41ed6731355f5b8f99f5ad": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Does creatine make you smarter?",
-      "link": "https://dynomight.net/creatine/",
-      "source": "DYNOMIGHT",
-      "hash": "9074bc9ad4ec4387b60c47beffcf692a"
+      "title": "Talk: Introducing Ghostty and Some Useful Zig Patterns",
+      "link": "https://mitchellh.com/writing/ghostty-and-useful-zig-patterns",
+      "source": "Mitchell Hashimoto",
+      "hash": "2c6cc976eb41ed6731355f5b8f99f5ad"
     }
   },
-  "91ebe2ff28106c713b675807666ecd29": {
-    "ts": 1797472808.1848416,
+  "3a33d9ab62622d932bb0079c3b01ea4e": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Pseudpocalypse",
-      "link": "https://dynomight.net/pseudpocalypse/",
-      "source": "DYNOMIGHT",
-      "hash": "91ebe2ff28106c713b675807666ecd29"
+      "title": "Ghostty Devlog 003",
+      "link": "https://mitchellh.com/writing/ghostty-devlog-003",
+      "source": "Mitchell Hashimoto",
+      "hash": "3a33d9ab62622d932bb0079c3b01ea4e"
     }
   },
-  "208f545795233a6c4d49e307f430d6c2": {
-    "ts": 1797472808.1848416,
+  "c03371c15f0f086320a9e48ee70867c4": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Life with hazard ratios",
-      "link": "https://dynomight.net/hazard-ratios/",
-      "source": "DYNOMIGHT",
-      "hash": "208f545795233a6c4d49e307f430d6c2"
+      "title": "Ghostty Devlog 002",
+      "link": "https://mitchellh.com/writing/ghostty-devlog-002",
+      "source": "Mitchell Hashimoto",
+      "hash": "c03371c15f0f086320a9e48ee70867c4"
     }
   },
-  "a50a3855da82c3b5f6c887af40b19594": {
-    "ts": 1797472808.1848416,
+  "805e600ea460fad776195a1d1abec4c3": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Blink if you’re human",
-      "link": "https://dynomight.net/blink/",
-      "source": "DYNOMIGHT",
-      "hash": "a50a3855da82c3b5f6c887af40b19594"
+      "title": "Ghostty Devlog 001",
+      "link": "https://mitchellh.com/writing/ghostty-devlog-001",
+      "source": "Mitchell Hashimoto",
+      "hash": "805e600ea460fad776195a1d1abec4c3"
     }
   },
-  "507cdd8bde63943ffa389657abfc863e": {
-    "ts": 1797472808.1848416,
+  "f20898d172f39dc28e02ac08653828e1": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "The worthlessness of vitamin D is mildly exaggerated",
-      "link": "https://dynomight.net/vitamin-d/",
-      "source": "DYNOMIGHT",
-      "hash": "507cdd8bde63943ffa389657abfc863e"
+      "title": "My Approach to Building Large Technical Projects",
+      "link": "https://mitchellh.com/writing/building-large-technical-projects",
+      "source": "Mitchell Hashimoto",
+      "hash": "f20898d172f39dc28e02ac08653828e1"
     }
   },
-  "ca47b2c30c4ea5345f38c213091f4fdb": {
-    "ts": 1797472808.1848416,
+  "809b71e5e23d44db022cf568fad7f9a1": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Is “colorectal cancer” rising in “young people”?",
-      "link": "https://dynomight.net/crc-rates/",
-      "source": "DYNOMIGHT",
-      "hash": "ca47b2c30c4ea5345f38c213091f4fdb"
+      "title": "Integrating Zig and SwiftUI",
+      "link": "https://mitchellh.com/writing/zig-and-swiftui",
+      "source": "Mitchell Hashimoto",
+      "hash": "809b71e5e23d44db022cf568fad7f9a1"
     }
   },
-  "9ad0a44486698e4f6cb3e3f90d574ffa": {
-    "ts": 1797472808.1848416,
+  "dfc3c1a04290866817b566c3c5d40131": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "What’s with all the slide decks?",
-      "link": "https://dynomight.net/slides/",
-      "source": "DYNOMIGHT",
-      "hash": "9ad0a44486698e4f6cb3e3f90d574ffa"
+      "title": "Prompt Engineering is for Transactional Prompting",
+      "link": "https://mitchellh.com/writing/prompt-engineering-transactional-prompting",
+      "source": "Mitchell Hashimoto",
+      "hash": "dfc3c1a04290866817b566c3c5d40131"
     }
   },
-  "2c4193c2461a2657a90f46eae7f50e5e": {
-    "ts": 1797472808.1848416,
+  "43acb3225dab448d60d0a7cdd8f9442d": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "You’re probably taking the wrong painkiller",
-      "link": "https://dynomight.net/painkillers/",
-      "source": "DYNOMIGHT",
-      "hash": "2c4193c2461a2657a90f46eae7f50e5e"
+      "title": "Using Nix with Dockerfiles",
+      "link": "https://mitchellh.com/writing/nix-with-dockerfiles",
+      "source": "Mitchell Hashimoto",
+      "hash": "43acb3225dab448d60d0a7cdd8f9442d"
     }
   },
-  "8ea7d43cba8bd91d230236756d1bc900": {
-    "ts": 1797472808.1848416,
+  "30b88011109eb2aa6b048768d912aeef": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "I quit drinking for a year",
-      "link": "https://dynomight.net/drinking/",
-      "source": "DYNOMIGHT",
-      "hash": "8ea7d43cba8bd91d230236756d1bc900"
+      "title": "Prompt Engineering vs. Blind Prompting",
+      "link": "https://mitchellh.com/writing/prompt-engineering-vs-blind-prompting",
+      "source": "Mitchell Hashimoto",
+      "hash": "30b88011109eb2aa6b048768d912aeef"
     }
   },
-  "37cca2182e9fc4dcad990f8cef81ab59": {
-    "ts": 1797472808.1848416,
+  "3f1b526f9e335b495f5ad4615adb427b": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "LLMs predict my coffee",
-      "link": "https://dynomight.net/coffee/",
-      "source": "DYNOMIGHT",
-      "hash": "37cca2182e9fc4dcad990f8cef81ab59"
+      "title": "Growth of AI Through a Cloud Lens",
+      "link": "https://mitchellh.com/writing/ai-through-a-cloud-lens",
+      "source": "Mitchell Hashimoto",
+      "hash": "3f1b526f9e335b495f5ad4615adb427b"
     }
   },
-  "8f246fc860fea45a639f1bdb3ff047e7": {
-    "ts": 1797472808.1848416,
+  "d25e12aceb70e45b635ca3352e19dc37": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "The modern formatting addiction in writing",
-      "link": "https://dynomight.net/formatting/",
-      "source": "DYNOMIGHT",
-      "hash": "8f246fc860fea45a639f1bdb3ff047e7"
+      "title": "My Startup Banking Story",
+      "link": "https://mitchellh.com/writing/my-startup-banking-story",
+      "source": "Mitchell Hashimoto",
+      "hash": "d25e12aceb70e45b635ca3352e19dc37"
     }
   },
-  "cbc92bac4e5231058584d9cdc2df2e8a": {
-    "ts": 1797472808.1848416,
+  "2ccea0b6a2884354cd08612ea3f0f03d": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Maybe there’s a pattern here?",
-      "link": "https://dynomight.net/pattern/",
-      "source": "DYNOMIGHT",
-      "hash": "cbc92bac4e5231058584d9cdc2df2e8a"
+      "title": "Contributing to Complex Projects",
+      "link": "https://mitchellh.com/writing/contributing-to-complex-projects",
+      "source": "Mitchell Hashimoto",
+      "hash": "2ccea0b6a2884354cd08612ea3f0f03d"
     }
   },
-  "8ad76f5d4aa80e21835c0770dc6e845f": {
-    "ts": 1797472808.1848416,
+  "1c5eee2b1923e27513530be20158e883": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Heritability of human life span is about 50% when heritability is redefined to be something different",
-      "link": "https://dynomight.net/lifespan/",
-      "source": "DYNOMIGHT",
-      "hash": "8ad76f5d4aa80e21835c0770dc6e845f"
+      "title": "Zig Build System Internals",
+      "link": "https://mitchellh.com/zig/build-internals",
+      "source": "Mitchell Hashimoto",
+      "hash": "1c5eee2b1923e27513530be20158e883"
     }
   },
-  "52dac457f537685d356241cce7837829": {
-    "ts": 1797472808.1848416,
+  "1dd9defda88a7bbbdb97b71196383d91": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Why read novels?",
-      "link": "https://dynomight.net/novels/",
-      "source": "DYNOMIGHT",
-      "hash": "52dac457f537685d356241cce7837829"
+      "title": "Zig Sema: ZIR => AIR",
+      "link": "https://mitchellh.com/zig/sema",
+      "source": "Mitchell Hashimoto",
+      "hash": "1dd9defda88a7bbbdb97b71196383d91"
     }
   },
-  "850fadf9840fd26b85988807e61ff09f": {
-    "ts": 1797472808.1848416,
+  "13b49ec8fb976593fb695db9b6672608": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Good if make prior after data instead of before",
-      "link": "https://dynomight.net/prior/",
-      "source": "DYNOMIGHT",
-      "hash": "850fadf9840fd26b85988807e61ff09f"
+      "title": "Zig AstGen: AST => ZIR",
+      "link": "https://mitchellh.com/zig/astgen",
+      "source": "Mitchell Hashimoto",
+      "hash": "13b49ec8fb976593fb695db9b6672608"
     }
   },
-  "ed746a4b70eb1c884137e141dc597a20": {
-    "ts": 1797472808.1848416,
+  "fd85cbd77b5a2e7969b214ff553ce40e": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Why the chicken crossed the road, according to various entities",
-      "link": "https://dynomight.net/chicken/",
-      "source": "DYNOMIGHT",
-      "hash": "ed746a4b70eb1c884137e141dc597a20"
+      "title": "Zig Parser",
+      "link": "https://mitchellh.com/zig/parser",
+      "source": "Mitchell Hashimoto",
+      "hash": "fd85cbd77b5a2e7969b214ff553ce40e"
     }
   },
-  "6e5e9cae0d7d2711253f9e37f21a12c4": {
-    "ts": 1797472808.1848416,
+  "17b5a33da54e481ecb1bb913dcee993e": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Underrated reasons to be thankful V",
-      "link": "https://dynomight.net/thanks-5/",
-      "source": "DYNOMIGHT",
-      "hash": "6e5e9cae0d7d2711253f9e37f21a12c4"
+      "title": "Zig Tokenizer",
+      "link": "https://mitchellh.com/zig/tokenizer",
+      "source": "Mitchell Hashimoto",
+      "hash": "17b5a33da54e481ecb1bb913dcee993e"
     }
   },
-  "a0a82f4a4035149bb6a164a93f012211": {
-    "ts": 1797472808.1848416,
+  "5f8718adf16fb51609f4f706134a8de2": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Make product worse, get money",
-      "link": "https://dynomight.net/worse/",
-      "source": "DYNOMIGHT",
-      "hash": "a0a82f4a4035149bb6a164a93f012211"
+      "title": "Comparing Filesystem Performance in Virtual Machines",
+      "link": "https://mitchellh.com/writing/comparing-filesystem-performance-in-virtual-machines",
+      "source": "Mitchell Hashimoto",
+      "hash": "5f8718adf16fb51609f4f706134a8de2"
     }
   },
-  "a23b8f78245821deafcaf77df6469045": {
-    "ts": 1797472808.1848416,
+  "8b47a3b57ae0d0cf968c980b48cf7106": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Dating: A mysterious constellation of facts",
-      "link": "https://dynomight.net/dating/",
-      "source": "DYNOMIGHT",
-      "hash": "a23b8f78245821deafcaf77df6469045"
+      "title": "Packer",
+      "link": "https://mitchellh.com/writing/packer",
+      "source": "Mitchell Hashimoto",
+      "hash": "8b47a3b57ae0d0cf968c980b48cf7106"
     }
   },
-  "125f27ec90c4e0d63b4d85275850dd45": {
-    "ts": 1797472808.1848416,
+  "ae329a5b5c998f6c0ca1b3f0b490f817": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Pointing machines, population pyramids, post office scandal, type species, and horse urine",
-      "link": "https://dynomight.net/shorts-6/",
-      "source": "DYNOMIGHT",
-      "hash": "125f27ec90c4e0d63b4d85275850dd45"
+      "title": "The Tao of Vagrant",
+      "link": "https://mitchellh.com/writing/the-tao-of-vagrant",
+      "source": "Mitchell Hashimoto",
+      "hash": "ae329a5b5c998f6c0ca1b3f0b490f817"
     }
   },
-  "f76632afb42bc5ee3687854db5ffd878": {
-    "ts": 1797472808.1848416,
+  "4b50858e2745c9fac97cca6993429ef4": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Bullying works",
-      "link": "https://xeiaso.net/blog/2026/bullying-works/",
-      "source": "Xe Iaso's blog",
-      "hash": "f76632afb42bc5ee3687854db5ffd878"
+      "title": "Automation Obsessed",
+      "link": "https://mitchellh.com/writing/automation-obsessed",
+      "source": "Mitchell Hashimoto",
+      "hash": "4b50858e2745c9fac97cca6993429ef4"
     }
   },
-  "c6f49bef77cb9bb85106dd1d55f71a0c": {
-    "ts": 1797472808.1848416,
+  "19dfb3a05b5475fa5c0ea4e1b8a717b1": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Temporary credentials travel with requests",
-      "link": "https://www.tigrisdata.com/blog/temp-creds/",
-      "source": "Xe Iaso's blog",
-      "hash": "c6f49bef77cb9bb85106dd1d55f71a0c"
+      "title": "Abandoning Rubygems",
+      "link": "https://mitchellh.com/writing/abandoning-rubygems",
+      "source": "Mitchell Hashimoto",
+      "hash": "19dfb3a05b5475fa5c0ea4e1b8a717b1"
     }
   },
-  "f04da2f1f3be5f0aec1d6f94392d55de": {
-    "ts": 1797472808.1848416,
+  "03eacf7c9a3dcd1f390f843fecae6d4d": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "\"No way to prevent this\" say users of only language where this regularly happens",
-      "link": "https://xeiaso.net/shitposts/no-way-to-prevent-this/memory-safety/CVE-2026-123633/",
-      "source": "Xe Iaso's blog",
-      "hash": "f04da2f1f3be5f0aec1d6f94392d55de"
+      "title": "APPLE: My Key to Success",
+      "link": "https://mitchellh.com/writing/apple-the-key-to-my-success",
+      "source": "Mitchell Hashimoto",
+      "hash": "03eacf7c9a3dcd1f390f843fecae6d4d"
     }
   },
-  "43c7df320a7129fb715ad13b9d4697ec": {
-    "ts": 1797472808.1848416,
+  "556edb1a0f381bd93546c841f2e959db": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "\"No way to prevent this\" say users of only language where this regularly happens",
-      "link": "https://xeiaso.net/shitposts/no-way-to-prevent-this/memory-safety/CVE-2026-98432/",
-      "source": "Xe Iaso's blog",
-      "hash": "43c7df320a7129fb715ad13b9d4697ec"
+      "title": "The New Normal",
+      "link": "https://mitchellh.com/writing/the-new-normal",
+      "source": "Mitchell Hashimoto",
+      "hash": "556edb1a0f381bd93546c841f2e959db"
     }
   },
-  "c2b0204f509ad11f4455e6e9da75be95": {
-    "ts": 1797472808.1848416,
+  "fcd73448678f6410a3dce8eb4261ae2c": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "\"No way to prevent this\" say users of only language where this regularly happens",
-      "link": "https://xeiaso.net/shitposts/no-way-to-prevent-this/memory-safety/CVE-2026-89078/",
-      "source": "Xe Iaso's blog",
-      "hash": "c2b0204f509ad11f4455e6e9da75be95"
-    }
-  },
-  "e7a1382c80c9c833e31fd0328fc64c66": {
-    "ts": 1797472808.1848416,
-    "processed": false,
-    "data": {
-      "title": "\"No way to prevent this\" say users of only language where this regularly happens",
-      "link": "https://xeiaso.net/shitposts/no-way-to-prevent-this/memory-safety/CVE-2026-93479/",
-      "source": "Xe Iaso's blog",
-      "hash": "e7a1382c80c9c833e31fd0328fc64c66"
-    }
-  },
-  "b341f6cf99cdeaee9b4c9359fb5f8371": {
-    "ts": 1797472808.1848416,
-    "processed": false,
-    "data": {
-      "title": "\"No way to prevent this\" say users of only language where this regularly happens",
-      "link": "https://xeiaso.net/shitposts/no-way-to-prevent-this/memory-safety/CVE-2026-94300/",
-      "source": "Xe Iaso's blog",
-      "hash": "b341f6cf99cdeaee9b4c9359fb5f8371"
-    }
-  },
-  "d3ae3581f13e69870079fa0af52ce6b6": {
-    "ts": 1797472808.1848416,
-    "processed": false,
-    "data": {
-      "title": "\"No way to prevent this\" say users of only language where this regularly happens",
-      "link": "https://xeiaso.net/shitposts/no-way-to-prevent-this/memory-safety/CVE-2026-111813/",
-      "source": "Xe Iaso's blog",
-      "hash": "d3ae3581f13e69870079fa0af52ce6b6"
-    }
-  },
-  "c10159f74bd03fede3245522ad59028d": {
-    "ts": 1797472808.1848416,
-    "processed": false,
-    "data": {
-      "title": "\"No way to prevent this\" say users of only language where this regularly happens",
-      "link": "https://xeiaso.net/shitposts/no-way-to-prevent-this/memory-safety/CVE-2026-111497/",
-      "source": "Xe Iaso's blog",
-      "hash": "c10159f74bd03fede3245522ad59028d"
-    }
-  },
-  "ae974b29985bf557b23d0af4e4a4b1a0": {
-    "ts": 1797472808.1848416,
-    "processed": false,
-    "data": {
-      "title": "\"No way to prevent this\" say users of only language where this regularly happens",
-      "link": "https://xeiaso.net/shitposts/no-way-to-prevent-this/memory-safety/CVE-2026-107891/",
-      "source": "Xe Iaso's blog",
-      "hash": "ae974b29985bf557b23d0af4e4a4b1a0"
-    }
-  },
-  "17a1ab5b4ef3dcd09e17b9af07da4073": {
-    "ts": 1797472808.1848416,
-    "processed": false,
-    "data": {
-      "title": "The case of the bug that caused network cards to catch fire, literally",
-      "link": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
+      "title": "Why didn’t Explorer automatically clean up broken notification icons?",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949/",
       "source": "The Old New Thing",
-      "hash": "17a1ab5b4ef3dcd09e17b9af07da4073"
+      "hash": "fcd73448678f6410a3dce8eb4261ae2c"
     }
   },
-  "07e0c7a265daa8aa0ce30dc4c222371e": {
-    "ts": 1797472808.1848416,
+  "6e04672fb0a83a7925570d4a896a5a2e": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "What happens when you set a local value on a XAML property that has a binding?",
-      "link": "https://devblogs.microsoft.com/oldnewthing/20261210-00/?p=112942/",
+      "title": "How can I hook the Paste operation in Windows Explorer?",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261211-00/?p=112945/",
       "source": "The Old New Thing",
-      "hash": "07e0c7a265daa8aa0ce30dc4c222371e"
+      "hash": "6e04672fb0a83a7925570d4a896a5a2e"
     }
   },
-  "e5bc41286afb4ea56e1e13c3587b39a3": {
-    "ts": 1797472808.1848416,
+  "a7a54d5b0f1dcfc6ee5e6597048ea730": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Why was the undefined opcode fault defined as a fault rather than a trap?",
-      "link": "https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/",
+      "title": "Fun fact: HTML DOM addEventListener discards duplicates",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/",
       "source": "The Old New Thing",
-      "hash": "e5bc41286afb4ea56e1e13c3587b39a3"
+      "hash": "a7a54d5b0f1dcfc6ee5e6597048ea730"
     }
   },
-  "c6b8dd91e4a774be2a76162c469fcc15": {
-    "ts": 1797472808.1848416,
+  "26289ec74f347080fdbb429fa7b42e8c": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Why did Steve Ballmer’s parody Windows 1.0 advertisement say “except in Nebraska” at the end?",
-      "link": "https://devblogs.microsoft.com/oldnewthing/20261208-00/?p=112938/",
+      "title": "What does Windows “posix-style delete” mean, and how do I get it?",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/",
       "source": "The Old New Thing",
-      "hash": "c6b8dd91e4a774be2a76162c469fcc15"
+      "hash": "26289ec74f347080fdbb429fa7b42e8c"
     }
   },
-  "cb7db4bc0694d9b15338901fe1df59e1": {
-    "ts": 1797472808.1848416,
+  "402e7f5bb68e1045ac0724804db0a3d8": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "API design note: Avoiding the mutex trap",
-      "link": "https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/",
+      "title": "The dialog manager doesn’t remember the resource ID, but that doesn’t stop you from leaving your own breadcrumbs",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261202-00/?p=112913/",
       "source": "The Old New Thing",
-      "hash": "cb7db4bc0694d9b15338901fe1df59e1"
+      "hash": "402e7f5bb68e1045ac0724804db0a3d8"
     }
   },
-  "8cf60858c9d803565b21369c92198e77": {
-    "ts": 1797472808.1848416,
+  "56f90fb07a8058416d4e92681479b781": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Reverse-engineering the vintage Intel 8087's tangent algorithm: more than CORDIC",
-      "link": "http://www.righto.com/2026/09/8087-tangent-cordic.html",
+      "title": "Inside the Intel 8087 chip: logarithm algorithms",
+      "link": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
       "source": "Ken Shirriff's blog",
-      "hash": "8cf60858c9d803565b21369c92198e77"
+      "hash": "56f90fb07a8058416d4e92681479b781"
     }
   },
-  "4bf67598e853880e4f97400ab48b7f42": {
-    "ts": 1797472808.1848416,
+  "d18fe5a29d86df6853d246df41c16d76": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Microcode in Intel's 8087 floating-point chip: the scale instruction",
-      "link": "http://www.righto.com/2026/09/8087-microcode-reverse-engineering-fscale.html",
+      "title": "Reverse engineering a vintage diode-transistor logic chip",
+      "link": "http://www.righto.com/2026/11/signetics-st680a-dtl-nand.html",
       "source": "Ken Shirriff's blog",
-      "hash": "4bf67598e853880e4f97400ab48b7f42"
+      "hash": "d18fe5a29d86df6853d246df41c16d76"
     }
   },
-  "8b22b9d7a8bdc33163a35ce1705e4551": {
-    "ts": 1797472808.1848416,
+  "7ce1e723587e1cd5d86e526dfadbe184": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Cores in space: The core memory module from a 1980 Spacelab computer",
-      "link": "http://www.righto.com/2026/08/spacelab-core-memory.html",
+      "title": "Inside the Intel 8087 chip: floating-point addition and subtraction",
+      "link": "http://www.righto.com/2026/10/8087-addition-subtraction-microcode.html",
       "source": "Ken Shirriff's blog",
-      "hash": "8b22b9d7a8bdc33163a35ce1705e4551"
+      "hash": "7ce1e723587e1cd5d86e526dfadbe184"
     }
   },
-  "0bf36dce966ecb5cac814bcf02544b0d": {
-    "ts": 1797472808.1848416,
+  "5f2f73b79911e2bb924adb694f28730e": {
+    "ts": 1797556143.0628502,
     "processed": false,
     "data": {
-      "title": "Energizing a vacuum-tube flip-flop module from a 1948 IBM system",
-      "link": "http://www.righto.com/2026/07/ibm-604-trigger-tube-module.html",
+      "title": "Inside a 1980s filter chip that uses switched capacitors",
+      "link": "http://www.righto.com/2026/10/ML10-switched-capacitor-filter.html",
       "source": "Ken Shirriff's blog",
-      "hash": "0bf36dce966ecb5cac814bcf02544b0d"
+      "hash": "5f2f73b79911e2bb924adb694f28730e"
+    }
+  },
+  "a4f132e01e12f7d4a4d91ee3fe1c0ffb": {
+    "ts": 1797556143.0628502,
+    "processed": false,
+    "data": {
+      "title": "Examining circuit boards from the Space Shuttle's I/O Processor",
+      "link": "http://www.righto.com/2026/06/space-shuttle-io-processor-boards.html",
+      "source": "Ken Shirriff's blog",
+      "hash": "a4f132e01e12f7d4a4d91ee3fe1c0ffb"
+    }
+  },
+  "159eb16fc9b4677583cc9c9dd47ed2df": {
+    "ts": 1797556143.0628502,
+    "processed": false,
+    "data": {
+      "title": "The adder at the heart of Intel's 8087 floating-point chip",
+      "link": "http://www.righto.com/2026/06/intel-8087-adder-reverse-engineered.html",
+      "source": "Ken Shirriff's blog",
+      "hash": "159eb16fc9b4677583cc9c9dd47ed2df"
+    }
+  },
+  "c59736ff492e3974cc81f1a5126fb7c9": {
+    "ts": 1797556143.0628502,
+    "processed": false,
+    "data": {
+      "title": "Powering up a module from the IBM 604: an electronic calculator from 1948",
+      "link": "http://www.righto.com/2026/06/ibm-604-thyraton-tube-module.html",
+      "source": "Ken Shirriff's blog",
+      "hash": "c59736ff492e3974cc81f1a5126fb7c9"
     }
   }
 }
