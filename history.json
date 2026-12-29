@@ -1,49 +1,4 @@
 {
-  "2d81134d365adf97624f617536c48b4d": {
-    "ts": 1795837271.9095201,
-    "processed": true
-  },
-  "910e209d7a40653d3a5909410e14c93d": {
-    "ts": 1795837271.9095201,
-    "processed": true
-  },
-  "5cc2baaa91be2777c0a7330c76d3a818": {
-    "ts": 1795837271.9095201,
-    "processed": true
-  },
-  "ecb6816742233a2541e0c4077db4fb8b": {
-    "ts": 1795837271.9095201,
-    "processed": true
-  },
-  "430a9186d101036e78d35d7f2581afda": {
-    "ts": 1795837271.9095201,
-    "processed": true
-  },
-  "d5bef13115f65e002555067d186832f8": {
-    "ts": 1795837242.1887362,
-    "processed": true,
-    "retry_count": 1
-  },
-  "a1b87781d5b1e213fcc4f00e15e66531": {
-    "ts": 1795920358.5225642,
-    "processed": true
-  },
-  "7168129201ed7ff95c24c8cc0fda73b3": {
-    "ts": 1795920358.5225642,
-    "processed": true
-  },
-  "8798b1ad6127ed9cc41a659318a1f3f3": {
-    "ts": 1795920358.5225642,
-    "processed": true
-  },
-  "025d3c1e17ab612863afc6776a2cc578": {
-    "ts": 1795920358.5225642,
-    "processed": true
-  },
-  "3f3c1d71f0a99cbfa0d28b0ffbd6e00a": {
-    "ts": 1795920358.5225642,
-    "processed": true
-  },
   "bba992f866d18084d96e931edf18fc73": {
     "ts": 1796007861.7272453,
     "processed": true
@@ -2603,504 +2558,556 @@
     "ts": 1798422922.0737178,
     "processed": true
   },
-  "03eacf7c9a3dcd1f390f843fecae6d4d": {
-    "ts": 1798422817.1092994,
+  "11be4583653a45c6ee7150e2349f43ae": {
+    "ts": 1798517209.6691477,
+    "processed": true
+  },
+  "d95865481208c448e5d8d53aea92ae40": {
+    "ts": 1798517209.6691477,
+    "processed": true
+  },
+  "96b0ff2f63d829444eb516f9f70427a8": {
+    "ts": 1798517209.6691477,
+    "processed": true
+  },
+  "198bac9168665c90725e4cd9ad912173": {
+    "ts": 1798517209.6691477,
+    "processed": true
+  },
+  "da9048eb41748de270d499ff4378112b": {
+    "ts": 1798517209.6691477,
+    "processed": true
+  },
+  "90716e653fdf2e6d8c7e95328c535488": {
+    "ts": 1798517209.6691477,
+    "processed": true
+  },
+  "f2bcb26ad5a4aebcf1fdf5fc72cee1b1": {
+    "ts": 1798517209.6691477,
+    "processed": true
+  },
+  "3bdebe0c6fabf74c9798b55179581f2d": {
+    "ts": 1798517209.6691477,
+    "processed": true
+  },
+  "4910c023477641560c801a01be9e0b6f": {
+    "ts": 1798517209.6691477,
+    "processed": true
+  },
+  "5bef5a38ac7df597ce07736ab2e17636": {
+    "ts": 1798517209.6691477,
+    "processed": true
+  },
+  "9d177c1dcef8c774534d80ad2af4df52": {
+    "ts": 1798517209.6691477,
+    "processed": true
+  },
+  "b480b919ec7b15da7f6600df86a241f6": {
+    "ts": 1798517209.6691477,
+    "processed": true
+  },
+  "dc3459560dd67e5021d980d97d4d144f": {
+    "ts": 1798517209.6691477,
+    "processed": true
+  },
+  "b612ece607e7bad1db2f6048e7a5f760": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "APPLE: My Key to Success",
-      "link": "https://mitchellh.com/writing/apple-the-key-to-my-success",
+      "title": "The “C” word",
+      "link": "https://blog.coredump.cx/p/the-c-word",
+      "source": "lcamtuf’s thing",
+      "hash": "b612ece607e7bad1db2f6048e7a5f760"
+    }
+  },
+  "a5f9a1e348ba4b1e8354898ab6ec619b": {
+    "ts": 1798517162.8756428,
+    "processed": false,
+    "data": {
+      "title": "What little hope remains",
+      "link": "https://blog.coredump.cx/p/what-little-hope-remains",
+      "source": "lcamtuf’s thing",
+      "hash": "a5f9a1e348ba4b1e8354898ab6ec619b"
+    }
+  },
+  "1fdea173f53ce2ea65ed9d0b20b8ea27": {
+    "ts": 1798517162.8756428,
+    "processed": false,
+    "data": {
+      "title": "Welcoming Ghostty Subsystem Maintainers",
+      "link": "https://mitchellh.com/writing/ghostty-subsystem-maintainers",
       "source": "Mitchell Hashimoto",
-      "hash": "03eacf7c9a3dcd1f390f843fecae6d4d"
+      "hash": "1fdea173f53ce2ea65ed9d0b20b8ea27"
     }
   },
-  "556edb1a0f381bd93546c841f2e959db": {
-    "ts": 1798422817.1092994,
+  "8911499a749fff39abc3c990d438375f": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "The New Normal",
-      "link": "https://mitchellh.com/writing/the-new-normal",
+      "title": "Ghostty: Reflecting on Reaching 1.0",
+      "link": "https://mitchellh.com/writing/ghostty-1-0-reflection",
       "source": "Mitchell Hashimoto",
-      "hash": "556edb1a0f381bd93546c841f2e959db"
+      "hash": "8911499a749fff39abc3c990d438375f"
     }
   },
-  "6dbfcdfd944779e4bc00cc4c370ecb07": {
-    "ts": 1798422817.1092994,
+  "37cca2182e9fc4dcad990f8cef81ab59": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "JSX Over The Wire",
-      "link": "https://overreacted.io/jsx-over-the-wire/",
-      "source": "overreacted — A blog by Dan Abramov",
-      "hash": "6dbfcdfd944779e4bc00cc4c370ecb07"
+      "title": "LLMs predict my coffee",
+      "link": "https://dynomight.net/coffee/",
+      "source": "DYNOMIGHT",
+      "hash": "37cca2182e9fc4dcad990f8cef81ab59"
     }
   },
-  "fe10d36e7e8c4b660aecbf07d7e62d6e": {
-    "ts": 1798422817.1092994,
+  "8f246fc860fea45a639f1bdb3ff047e7": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "React for Two Computers",
-      "link": "https://overreacted.io/react-for-two-computers/",
-      "source": "overreacted — A blog by Dan Abramov",
-      "hash": "fe10d36e7e8c4b660aecbf07d7e62d6e"
+      "title": "The modern formatting addiction in writing",
+      "link": "https://dynomight.net/formatting/",
+      "source": "DYNOMIGHT",
+      "hash": "8f246fc860fea45a639f1bdb3ff047e7"
     }
   },
-  "f066b65531c59f98369a26ab31fbcdd6": {
-    "ts": 1798422817.1092994,
+  "cbc92bac4e5231058584d9cdc2df2e8a": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "The Two Reacts",
-      "link": "https://overreacted.io/the-two-reacts/",
-      "source": "overreacted — A blog by Dan Abramov",
-      "hash": "f066b65531c59f98369a26ab31fbcdd6"
+      "title": "Maybe there’s a pattern here?",
+      "link": "https://dynomight.net/pattern/",
+      "source": "DYNOMIGHT",
+      "hash": "cbc92bac4e5231058584d9cdc2df2e8a"
     }
   },
-  "a1ef63a9813f875e6a85752c6559ff5e": {
-    "ts": 1798422817.1092994,
+  "8ad76f5d4aa80e21835c0770dc6e845f": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "A Chain Reaction",
-      "link": "https://overreacted.io/a-chain-reaction/",
-      "source": "overreacted — A blog by Dan Abramov",
-      "hash": "a1ef63a9813f875e6a85752c6559ff5e"
+      "title": "Heritability of human life span is about 50% when heritability is redefined to be something different",
+      "link": "https://dynomight.net/lifespan/",
+      "source": "DYNOMIGHT",
+      "hash": "8ad76f5d4aa80e21835c0770dc6e845f"
     }
   },
-  "173cf2c27bec9df596bafb0105d7d878": {
-    "ts": 1798422817.1092994,
+  "52dac457f537685d356241cce7837829": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "npm audit: Broken by Design",
-      "link": "https://overreacted.io/npm-audit-broken-by-design/",
-      "source": "overreacted — A blog by Dan Abramov",
-      "hash": "173cf2c27bec9df596bafb0105d7d878"
+      "title": "Why read novels?",
+      "link": "https://dynomight.net/novels/",
+      "source": "DYNOMIGHT",
+      "hash": "52dac457f537685d356241cce7837829"
     }
   },
-  "97f0d9970b5b8b97118d93dfb86ea9cf": {
-    "ts": 1798422817.1092994,
+  "850fadf9840fd26b85988807e61ff09f": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Before You memo()",
-      "link": "https://overreacted.io/before-you-memo/",
-      "source": "overreacted — A blog by Dan Abramov",
-      "hash": "97f0d9970b5b8b97118d93dfb86ea9cf"
+      "title": "Good if make prior after data instead of before",
+      "link": "https://dynomight.net/prior/",
+      "source": "DYNOMIGHT",
+      "hash": "850fadf9840fd26b85988807e61ff09f"
     }
   },
-  "91ea2b241413367b41e4aef3400d0b69": {
-    "ts": 1798422817.1092994,
+  "ed746a4b70eb1c884137e141dc597a20": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "The WET Codebase",
-      "link": "https://overreacted.io/the-wet-codebase/",
-      "source": "overreacted — A blog by Dan Abramov",
-      "hash": "91ea2b241413367b41e4aef3400d0b69"
+      "title": "Why the chicken crossed the road, according to various entities",
+      "link": "https://dynomight.net/chicken/",
+      "source": "DYNOMIGHT",
+      "hash": "ed746a4b70eb1c884137e141dc597a20"
     }
   },
-  "8c548fa5b7dad17c80f14bdc4578d232": {
-    "ts": 1798422817.1092994,
+  "6e5e9cae0d7d2711253f9e37f21a12c4": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Goodbye, Clean Code",
-      "link": "https://overreacted.io/goodbye-clean-code/",
-      "source": "overreacted — A blog by Dan Abramov",
-      "hash": "8c548fa5b7dad17c80f14bdc4578d232"
+      "title": "Underrated reasons to be thankful V",
+      "link": "https://dynomight.net/thanks-5/",
+      "source": "DYNOMIGHT",
+      "hash": "6e5e9cae0d7d2711253f9e37f21a12c4"
     }
   },
-  "5fe8f3f3ebfb0fdfa7a427fa324d6d04": {
-    "ts": 1798422817.1092994,
+  "a0a82f4a4035149bb6a164a93f012211": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "My Decade in Review",
-      "link": "https://overreacted.io/my-decade-in-review/",
-      "source": "overreacted — A blog by Dan Abramov",
-      "hash": "5fe8f3f3ebfb0fdfa7a427fa324d6d04"
+      "title": "Make product worse, get money",
+      "link": "https://dynomight.net/worse/",
+      "source": "DYNOMIGHT",
+      "hash": "a0a82f4a4035149bb6a164a93f012211"
     }
   },
-  "d55d41db7a0d380b9f39b130a38a776e": {
-    "ts": 1798422817.1092994,
+  "a23b8f78245821deafcaf77df6469045": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "What Are the React Team Principles?",
-      "link": "https://overreacted.io/what-are-the-react-team-principles/",
-      "source": "overreacted — A blog by Dan Abramov",
-      "hash": "d55d41db7a0d380b9f39b130a38a776e"
+      "title": "Dating: A mysterious constellation of facts",
+      "link": "https://dynomight.net/dating/",
+      "source": "DYNOMIGHT",
+      "hash": "a23b8f78245821deafcaf77df6469045"
     }
   },
-  "a13552203b060add28fac08d50c97629": {
-    "ts": 1798422817.1092994,
+  "125f27ec90c4e0d63b4d85275850dd45": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "On let vs const",
-      "link": "https://overreacted.io/on-let-vs-const/",
-      "source": "overreacted — A blog by Dan Abramov",
-      "hash": "a13552203b060add28fac08d50c97629"
+      "title": "Pointing machines, population pyramids, post office scandal, type species, and horse urine",
+      "link": "https://dynomight.net/shorts-6/",
+      "source": "DYNOMIGHT",
+      "hash": "125f27ec90c4e0d63b4d85275850dd45"
     }
   },
-  "4a0b4e9dc9df7331a8d289c2e8b21546": {
-    "ts": 1798422817.1092994,
+  "f76632afb42bc5ee3687854db5ffd878": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "How Are Function Components Different from Classes?",
-      "link": "https://overreacted.io/how-are-function-components-different-from-classes/",
-      "source": "overreacted — A blog by Dan Abramov",
-      "hash": "4a0b4e9dc9df7331a8d289c2e8b21546"
+      "title": "Bullying works",
+      "link": "https://xeiaso.net/blog/2026/bullying-works/",
+      "source": "Xe Iaso's blog",
+      "hash": "f76632afb42bc5ee3687854db5ffd878"
     }
   },
-  "94b8e4caa1462761436fbd03b4e2aff1": {
-    "ts": 1798422817.1092994,
+  "c6f49bef77cb9bb85106dd1d55f71a0c": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Coping with Feedback",
-      "link": "https://overreacted.io/coping-with-feedback/",
-      "source": "overreacted — A blog by Dan Abramov",
-      "hash": "94b8e4caa1462761436fbd03b4e2aff1"
+      "title": "Temporary credentials travel with requests",
+      "link": "https://www.tigrisdata.com/blog/temp-creds/",
+      "source": "Xe Iaso's blog",
+      "hash": "c6f49bef77cb9bb85106dd1d55f71a0c"
     }
   },
-  "4b92553391922824ec7ebc864ba151c7": {
-    "ts": 1798422817.1092994,
+  "f04da2f1f3be5f0aec1d6f94392d55de": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Fix Like No One’s Watching",
-      "link": "https://overreacted.io/fix-like-no-ones-watching/",
-      "source": "overreacted — A blog by Dan Abramov",
-      "hash": "4b92553391922824ec7ebc864ba151c7"
+      "title": "\"No way to prevent this\" say users of only language where this regularly happens",
+      "link": "https://xeiaso.net/shitposts/no-way-to-prevent-this/memory-safety/CVE-2026-123633/",
+      "source": "Xe Iaso's blog",
+      "hash": "f04da2f1f3be5f0aec1d6f94392d55de"
     }
   },
-  "4b816f37da8cb0ecb2b58beff9adb7ad": {
-    "ts": 1798422817.1092994,
+  "43c7df320a7129fb715ad13b9d4697ec": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Making setInterval Declarative with React Hooks",
-      "link": "https://overreacted.io/making-setinterval-declarative-with-react-hooks/",
-      "source": "overreacted — A blog by Dan Abramov",
-      "hash": "4b816f37da8cb0ecb2b58beff9adb7ad"
+      "title": "\"No way to prevent this\" say users of only language where this regularly happens",
+      "link": "https://xeiaso.net/shitposts/no-way-to-prevent-this/memory-safety/CVE-2026-98432/",
+      "source": "Xe Iaso's blog",
+      "hash": "43c7df320a7129fb715ad13b9d4697ec"
     }
   },
-  "da0feb63d5975592102fc5086be66079": {
-    "ts": 1798422817.1092994,
+  "c2b0204f509ad11f4455e6e9da75be95": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "React as a UI Runtime",
-      "link": "https://overreacted.io/react-as-a-ui-runtime/",
-      "source": "overreacted — A blog by Dan Abramov",
-      "hash": "da0feb63d5975592102fc5086be66079"
+      "title": "\"No way to prevent this\" say users of only language where this regularly happens",
+      "link": "https://xeiaso.net/shitposts/no-way-to-prevent-this/memory-safety/CVE-2026-89078/",
+      "source": "Xe Iaso's blog",
+      "hash": "c2b0204f509ad11f4455e6e9da75be95"
     }
   },
-  "a5c5779f76a95e74feab028cf2732a64": {
-    "ts": 1798422817.1092994,
+  "e7a1382c80c9c833e31fd0328fc64c66": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Why Isn’t X a Hook?",
-      "link": "https://overreacted.io/why-isnt-x-a-hook/",
-      "source": "overreacted — A blog by Dan Abramov",
-      "hash": "a5c5779f76a95e74feab028cf2732a64"
+      "title": "\"No way to prevent this\" say users of only language where this regularly happens",
+      "link": "https://xeiaso.net/shitposts/no-way-to-prevent-this/memory-safety/CVE-2026-93479/",
+      "source": "Xe Iaso's blog",
+      "hash": "e7a1382c80c9c833e31fd0328fc64c66"
     }
   },
-  "a24df39d732f66d53c68a97fcd131538": {
-    "ts": 1798422817.1092994,
+  "b341f6cf99cdeaee9b4c9359fb5f8371": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "The “Bug-O” Notation",
-      "link": "https://overreacted.io/the-bug-o-notation/",
-      "source": "overreacted — A blog by Dan Abramov",
-      "hash": "a24df39d732f66d53c68a97fcd131538"
+      "title": "\"No way to prevent this\" say users of only language where this regularly happens",
+      "link": "https://xeiaso.net/shitposts/no-way-to-prevent-this/memory-safety/CVE-2026-94300/",
+      "source": "Xe Iaso's blog",
+      "hash": "b341f6cf99cdeaee9b4c9359fb5f8371"
     }
   },
-  "886ce164edc893c924de664c8a4b9a14": {
-    "ts": 1798422817.1092994,
+  "d3ae3581f13e69870079fa0af52ce6b6": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Preparing for a Tech Talk, Part 2: What, Why, and How",
-      "link": "https://overreacted.io/preparing-for-tech-talk-part-2-what-why-and-how/",
-      "source": "overreacted — A blog by Dan Abramov",
-      "hash": "886ce164edc893c924de664c8a4b9a14"
+      "title": "\"No way to prevent this\" say users of only language where this regularly happens",
+      "link": "https://xeiaso.net/shitposts/no-way-to-prevent-this/memory-safety/CVE-2026-111813/",
+      "source": "Xe Iaso's blog",
+      "hash": "d3ae3581f13e69870079fa0af52ce6b6"
     }
   },
-  "7cf94a427bcc176ea847da8e615608bf": {
-    "ts": 1798422817.1092994,
+  "c10159f74bd03fede3245522ad59028d": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "The Elements of UI Engineering",
-      "link": "https://overreacted.io/the-elements-of-ui-engineering/",
-      "source": "overreacted — A blog by Dan Abramov",
-      "hash": "7cf94a427bcc176ea847da8e615608bf"
+      "title": "\"No way to prevent this\" say users of only language where this regularly happens",
+      "link": "https://xeiaso.net/shitposts/no-way-to-prevent-this/memory-safety/CVE-2026-111497/",
+      "source": "Xe Iaso's blog",
+      "hash": "c10159f74bd03fede3245522ad59028d"
     }
   },
-  "9016e7c3d935af73950106af0e466c9e": {
-    "ts": 1798422817.1092994,
+  "17a1ab5b4ef3dcd09e17b9af07da4073": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Things I Don’t Know as of 2018",
-      "link": "https://overreacted.io/things-i-dont-know-as-of-2018/",
-      "source": "overreacted — A blog by Dan Abramov",
-      "hash": "9016e7c3d935af73950106af0e466c9e"
+      "title": "The case of the bug that caused network cards to catch fire, literally",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
+      "source": "The Old New Thing",
+      "hash": "17a1ab5b4ef3dcd09e17b9af07da4073"
     }
   },
-  "d7828739d37ae0eaa59d37705b1a4d89": {
-    "ts": 1798422817.1092994,
+  "07e0c7a265daa8aa0ce30dc4c222371e": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Preparing for a Tech Talk, Part 1: Motivation",
-      "link": "https://overreacted.io/preparing-for-tech-talk-part-1-motivation/",
-      "source": "overreacted — A blog by Dan Abramov",
-      "hash": "d7828739d37ae0eaa59d37705b1a4d89"
+      "title": "What happens when you set a local value on a XAML property that has a binding?",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261210-00/?p=112942/",
+      "source": "The Old New Thing",
+      "hash": "07e0c7a265daa8aa0ce30dc4c222371e"
     }
   },
-  "d507827d97a325bb166ccd4471d0bd79": {
-    "ts": 1798422817.1092994,
+  "e5bc41286afb4ea56e1e13c3587b39a3": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Scam Telegram: Uncovering a network of groups spreading crypto drainers",
-      "link": "https://timsh.org/scam-telegram-investigation/",
-      "source": "tim.sh",
-      "hash": "d507827d97a325bb166ccd4471d0bd79"
+      "title": "Why was the undefined opcode fault defined as a fault rather than a trap?",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/",
+      "source": "The Old New Thing",
+      "hash": "e5bc41286afb4ea56e1e13c3587b39a3"
     }
   },
-  "bff251729c5049998033d00b358c5b0c": {
-    "ts": 1798422817.1092994,
+  "5fdb5b8dba2ece53e21f679d90bc9961": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Why you should self-host your (vibecoded) app",
-      "link": "https://timsh.org/why-you-should-self-host/",
-      "source": "tim.sh",
-      "hash": "bff251729c5049998033d00b358c5b0c"
+      "title": "Conditions in the Intel 8087 floating-point chip's microcode",
+      "link": "http://www.righto.com/2025/12/8087-microcode-conditions.html",
+      "source": "Ken Shirriff's blog",
+      "hash": "5fdb5b8dba2ece53e21f679d90bc9961"
     }
   },
-  "6842418e2cfc3fd447e6c397e31add9f": {
-    "ts": 1798422817.1092994,
+  "6525991ff9c52c08d906bd56dc75d583": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Switching to Claude Code + VSCode inside Docker",
-      "link": "https://timsh.org/claude-inside-docker/",
-      "source": "tim.sh",
-      "hash": "6842418e2cfc3fd447e6c397e31add9f"
+      "title": "The stack circuitry of the Intel 8087 floating point chip, reverse-engineered",
+      "link": "http://www.righto.com/2025/12/8087-stack-circuitry.html",
+      "source": "Ken Shirriff's blog",
+      "hash": "6525991ff9c52c08d906bd56dc75d583"
     }
   },
-  "cfc88813821e48f39e34e42b5dd93ea1": {
-    "ts": 1798422817.1092994,
+  "8638b7dfe888cce9fdd4a5dc3e2c9fad": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Everyone knows your location, Part 2: try it yourself and share the results",
-      "link": "https://timsh.org/everyone-knows-your-location-part-2-try-it-yourself/",
-      "source": "tim.sh",
-      "hash": "cfc88813821e48f39e34e42b5dd93ea1"
+      "title": "Unusual circuits in the Intel 386's standard cell logic",
+      "link": "http://www.righto.com/2025/11/unusual-386-standard-cell-circuits.html",
+      "source": "Ken Shirriff's blog",
+      "hash": "8638b7dfe888cce9fdd4a5dc3e2c9fad"
     }
   },
-  "e1a40b6a7b86f59c78f1090cb2fd6256": {
-    "ts": 1798422817.1092994,
+  "3a458a974c3fdc99d55a2c100ef143b1": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Github scam investigation: Thousands of \"mods\" and \"cracks\" stealing your data",
-      "link": "https://timsh.org/github-scam-investigation-thousands-of-mods-and-cracks-stealing-your-data/",
-      "source": "tim.sh",
-      "hash": "e1a40b6a7b86f59c78f1090cb2fd6256"
+      "title": "Solving the NYTimes Pips puzzle with a constraint solver",
+      "link": "http://www.righto.com/2025/10/solve-nyt-pips-with-constraints.html",
+      "source": "Ken Shirriff's blog",
+      "hash": "3a458a974c3fdc99d55a2c100ef143b1"
     }
   },
-  "205a3798edbb23958344bfec3122f228": {
-    "ts": 1798422817.1092994,
+  "1acb69168c5b905a21d939e539a6e5a9": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Everyone knows your location: tracking myself down through in-app ads",
-      "link": "https://timsh.org/tracking-myself-down-through-in-app-ads/",
-      "source": "tim.sh",
-      "hash": "205a3798edbb23958344bfec3122f228"
+      "title": "A Navajo weaving of an integrated circuit: the 555 timer",
+      "link": "http://www.righto.com/2025/09/marilou-schultz-navajo-555-weaving.html",
+      "source": "Ken Shirriff's blog",
+      "hash": "1acb69168c5b905a21d939e539a6e5a9"
     }
   },
-  "d749b749e744d6d48a9bd8bd6ed841b8": {
-    "ts": 1798422817.1092994,
+  "9c5ed2511ac473817c94845bc7fb6b19": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "$2m laundered: the YouTube crypto tutorials’ huge scam (investigation)",
-      "link": "https://timsh.org/2m-laundered-the-youtube-crypto-tutorials-huge-scam-investigation/",
-      "source": "tim.sh",
-      "hash": "d749b749e744d6d48a9bd8bd6ed841b8"
+      "title": "Why do people keep writing about the imaginary compound Cr2Gr2Te6?",
+      "link": "http://www.righto.com/2025/08/Cr2Ge2Te6-not-Cr2Gr2Te6.html",
+      "source": "Ken Shirriff's blog",
+      "hash": "9c5ed2511ac473817c94845bc7fb6b19"
     }
   },
-  "392e26dfd20b54604e824d35dd6b1339": {
-    "ts": 1798422817.1092994,
+  "c20c83c40d664c9fa53a6c954a197260": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "I made a Chrome extension to help avoid playing cheaters in chess",
-      "link": "https://timsh.org/i-made-a-chrome-extension-to-help-avoid-playing-cheaters-in-chess/",
-      "source": "tim.sh",
-      "hash": "392e26dfd20b54604e824d35dd6b1339"
+      "title": "Here be dragons: Preventing static damage, latchup, and metastability in the 386",
+      "link": "http://www.righto.com/2025/08/static-latchup-metastability-386.html",
+      "source": "Ken Shirriff's blog",
+      "hash": "c20c83c40d664c9fa53a6c954a197260"
     }
   },
-  "3d132b245a0c7985024423dc7b316aac": {
-    "ts": 1798422817.1092994,
+  "ceaa2373f9972a6e8c07bef4ebb85576": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "How I created an Ethereum Proof-of-Stake demo",
-      "link": "https://timsh.org/how-i-created-an-ethereum-proof-of-stake-demo-entirely-with-ai/",
-      "source": "tim.sh",
-      "hash": "3d132b245a0c7985024423dc7b316aac"
+      "title": "A Language For Nobody",
+      "link": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "source": "Armin Ronacher's Thoughts and Writings",
+      "hash": "ceaa2373f9972a6e8c07bef4ebb85576"
     }
   },
-  "708fbf2f4b2d29db81740843dfcf289b": {
-    "ts": 1798422817.1092994,
+  "2a94d1e7df8b17393605d0b148d302c5": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Why I created Ethereum Proof of Stake demo",
-      "link": "https://timsh.org/why-i-created-ethereum-proof-of-stake-demo/",
-      "source": "tim.sh",
-      "hash": "708fbf2f4b2d29db81740843dfcf289b"
+      "title": "Debugging Routers",
+      "link": "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
+      "source": "Armin Ronacher's Thoughts and Writings",
+      "hash": "2a94d1e7df8b17393605d0b148d302c5"
     }
   },
-  "d2668fdd44201ccc7f4dfacd49291df4": {
-    "ts": 1798422817.1092994,
+  "811cbe0c8090ce16daf30d53e2045fa1": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Widest possible Möbius strip",
-      "link": "https://www.johndcook.com/blog/2026/12/26/widest-possible-mobius-strip/",
-      "source": "John D. Cook",
-      "hash": "d2668fdd44201ccc7f4dfacd49291df4"
+      "title": "Bob’s Company",
+      "link": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "source": "Armin Ronacher's Thoughts and Writings",
+      "hash": "811cbe0c8090ce16daf30d53e2045fa1"
     }
   },
-  "17fdfc8f9d48d19276e34eb432aab8ac": {
-    "ts": 1798422817.1092994,
+  "0723f9d6bc30120b3116015629060cbe": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Good Integers",
-      "link": "https://www.johndcook.com/blog/2026/12/26/good-integers/",
-      "source": "John D. Cook",
-      "hash": "17fdfc8f9d48d19276e34eb432aab8ac"
+      "title": "Anthropic has lost the plot",
+      "link": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+      "source": "Marcus on AI",
+      "hash": "0723f9d6bc30120b3116015629060cbe"
     }
   },
-  "8e36a5ba43cb634ff390da9aa45a83c0": {
-    "ts": 1798422817.1092994,
+  "b81b337671e44d013afe7ba2b9862d30": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Solving configuration issues",
-      "link": "https://www.johndcook.com/blog/2026/12/26/configuration-issue/",
-      "source": "John D. Cook",
-      "hash": "8e36a5ba43cb634ff390da9aa45a83c0"
+      "title": "Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting",
+      "link": "https://garymarcus.substack.com/p/breaking-anthropic-has-already-fallen",
+      "source": "Marcus on AI",
+      "hash": "b81b337671e44d013afe7ba2b9862d30"
     }
   },
-  "76d6454b4cb81d2309d7195d5957e84d": {
-    "ts": 1798422817.1092994,
+  "b62b22fae4840d0f21e488ba4f83ce5d": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Post-quantum digital signatures",
-      "link": "https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/",
-      "source": "John D. Cook",
-      "hash": "76d6454b4cb81d2309d7195d5957e84d"
+      "title": "Watch the watch!",
+      "link": "https://garymarcus.substack.com/p/watch-the-watch",
+      "source": "Marcus on AI",
+      "hash": "b62b22fae4840d0f21e488ba4f83ce5d"
     }
   },
-  "43a2aab17fc52e61df5aafd7fd3277a0": {
-    "ts": 1798422817.1092994,
+  "5847f6075159d0c95ae7615358e041bf": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Shape vs Position",
-      "link": "https://www.johndcook.com/blog/2026/12/21/shape-vs-position/",
-      "source": "John D. Cook",
-      "hash": "43a2aab17fc52e61df5aafd7fd3277a0"
+      "title": "Anthropic’s efforts at AI safety have been a failure, and a charade",
+      "link": "https://garymarcus.substack.com/p/anthropics-efforts-at-ai-safety-have",
+      "source": "Marcus on AI",
+      "hash": "5847f6075159d0c95ae7615358e041bf"
     }
   },
-  "3d957616fdd71a9a935426cf94ab9b0b": {
-    "ts": 1798422817.1092994,
+  "8ac4c04ba215ca6d1ef442e7e217cd03": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Winter solstice",
-      "link": "https://www.johndcook.com/blog/2026/12/20/winter-solstice/",
-      "source": "John D. Cook",
-      "hash": "3d957616fdd71a9a935426cf94ab9b0b"
+      "title": "How bad might things get?",
+      "link": "https://garymarcus.substack.com/p/how-bad-might-things-get",
+      "source": "Marcus on AI",
+      "hash": "8ac4c04ba215ca6d1ef442e7e217cd03"
     }
   },
-  "a062b3e329a96f7ae0883e1607990a6b": {
-    "ts": 1798422817.1092994,
+  "eaabd7fa7b6d1262c71db2d0fc793797": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Tensor rank",
-      "link": "https://www.johndcook.com/blog/2026/12/20/tensor-rank/",
-      "source": "John D. Cook",
-      "hash": "a062b3e329a96f7ae0883e1607990a6b"
+      "title": "Pay me nine figures and nobody gets hurt",
+      "link": "https://garymarcus.substack.com/p/pay-me-nine-figures-and-nobody-gets",
+      "source": "Marcus on AI",
+      "hash": "eaabd7fa7b6d1262c71db2d0fc793797"
     }
   },
-  "a9bf7ba22033694cff166909b1a7039d": {
-    "ts": 1798422817.1092994,
+  "30b30292474c4415dc7b7b34d53ea119": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Finding hay in a haystack",
-      "link": "https://www.johndcook.com/blog/2026/12/19/finding-hay-in-a-haystack/",
-      "source": "John D. Cook",
-      "hash": "a9bf7ba22033694cff166909b1a7039d"
+      "title": "Nine predictions for 2027 from a generative AI realist",
+      "link": "https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a",
+      "source": "Marcus on AI",
+      "hash": "30b30292474c4415dc7b7b34d53ea119"
     }
   },
-  "269dc4bf9cedee3372eb0156d9a3bec2": {
-    "ts": 1798422817.1092994,
+  "3f0f4813f1f1a82ce1a429a19b0c45b6": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Fermat’s Latest Theorem",
-      "link": "https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/",
-      "source": "John D. Cook",
-      "hash": "269dc4bf9cedee3372eb0156d9a3bec2"
+      "title": "Could the Huang-Trump Affair turn out to be the worst scandal in American history?",
+      "link": "https://garymarcus.substack.com/p/could-the-huang-trump-affair-turn",
+      "source": "Marcus on AI",
+      "hash": "3f0f4813f1f1a82ce1a429a19b0c45b6"
     }
   },
-  "08da7b0980237a75f041bab9afddfcc9": {
-    "ts": 1798422817.1092994,
+  "f96965033c89861853c240589f2cd48f": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Connecting statistics and complex analysis",
-      "link": "https://www.johndcook.com/blog/2026/12/19/r-variance/",
-      "source": "John D. Cook",
-      "hash": "08da7b0980237a75f041bab9afddfcc9"
+      "title": "Jensen Huang’s timeline may be falling apart",
+      "link": "https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling",
+      "source": "Marcus on AI",
+      "hash": "f96965033c89861853c240589f2cd48f"
     }
   },
-  "e62b3579c9e9e10c9d7bcd8cca7bdc3b": {
-    "ts": 1798422817.1092994,
+  "86fbef12765b056d9fecc53fb9958e37": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Stumbling into an interesting problem",
-      "link": "https://www.johndcook.com/blog/2026/12/18/stumbling-into-an-interesting-problem/",
-      "source": "John D. Cook",
-      "hash": "e62b3579c9e9e10c9d7bcd8cca7bdc3b"
+      "title": "Something appears to be rotten in the state of Nvidia",
+      "link": "https://garymarcus.substack.com/p/something-appears-to-be-rotten-in",
+      "source": "Marcus on AI",
+      "hash": "86fbef12765b056d9fecc53fb9958e37"
     }
   },
-  "4709a4851fcc80e615ebfd16953135b6": {
-    "ts": 1798422817.1092994,
+  "861e0e0bfdf7024e51ea4d009c40faec": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Pell’s equation and Chebyshev’s polynomials",
-      "link": "https://www.johndcook.com/blog/2026/12/17/pell-chebyshev/",
-      "source": "John D. Cook",
-      "hash": "4709a4851fcc80e615ebfd16953135b6"
+      "title": "Generative AI’s “Total Addressable Profitable Market” remains low",
+      "link": "https://garymarcus.substack.com/p/generative-ais-total-addressable",
+      "source": "Marcus on AI",
+      "hash": "861e0e0bfdf7024e51ea4d009c40faec"
     }
   },
-  "ccc19dc092d87da5657910fa83913600": {
-    "ts": 1798422817.1092994,
+  "d6c18566ce262a75936dfbc7e7fb32bb": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "New discrete logarithm algorithm for elliptic curves",
-      "link": "https://www.johndcook.com/blog/2026/12/15/elliptic-curve-discrete-log-algorithm/",
-      "source": "John D. Cook",
-      "hash": "ccc19dc092d87da5657910fa83913600"
+      "title": "BREAKING: Employees at OpenAI and Anthropic are panicking",
+      "link": "https://garymarcus.substack.com/p/breaking-employees-at-openai-and",
+      "source": "Marcus on AI",
+      "hash": "d6c18566ce262a75936dfbc7e7fb32bb"
     }
   },
-  "82ff747da24adf19e704b3b1661b5931": {
-    "ts": 1798422817.1092994,
+  "1c11973a5605084391fe581cb496d325": {
+    "ts": 1798517162.8756428,
     "processed": false,
     "data": {
-      "title": "Discrete logarithm for fields with odd characteristic",
-      "link": "https://www.johndcook.com/blog/2026/12/15/discrete-log-odd-characteristic/",
-      "source": "John D. Cook",
-      "hash": "82ff747da24adf19e704b3b1661b5931"
-    }
-  },
-  "85579aea3edb42e43f3c3cb48397500a": {
-    "ts": 1798422817.1092994,
-    "processed": false,
-    "data": {
-      "title": "New sphere packing result",
-      "link": "https://www.johndcook.com/blog/2026/12/15/new-sphere-packing-result/",
-      "source": "John D. Cook",
-      "hash": "85579aea3edb42e43f3c3cb48397500a"
-    }
-  },
-  "21e628f9aa43cc368e06a535547b4bc3": {
-    "ts": 1798422817.1092994,
-    "processed": false,
-    "data": {
-      "title": "Major Generalization of Fermat’s Theorem",
-      "link": "https://www.johndcook.com/blog/2026/12/15/beal-conjecture-proved/",
-      "source": "John D. Cook",
-      "hash": "21e628f9aa43cc368e06a535547b4bc3"
+      "title": "Breaking: When it comes to generative AI, the bump from rehiring Jensen doesn’t appear to be holding",
+      "link": "https://garymarcus.substack.com/p/breaking-when-it-comes-to-generative",
+      "source": "Marcus on AI",
+      "hash": "1c11973a5605084391fe581cb496d325"
     }
   }
 }
